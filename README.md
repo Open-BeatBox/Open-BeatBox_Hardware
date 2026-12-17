@@ -72,6 +72,17 @@ from the ICM GitLab project `icm-institute/rnd/projects/burguiere_beatbox_websit
 renamed from `CAD_files/` and `ECAD_files/`; use `git log --follow <file>` to
 see a file's history across the renames.
 
+`electronics/` now matches `03_ECAD_files` at commit
+`3732b3de06b0492acb5cdbed768535dbfaff7d20` of that project (4 December 2026).
+Compared with release `biorxiv-v1`, this changes `BB_RPI_shield_V1` only: the
+RTC `I2C_SCL` line moved from GPIO9 to GPIO11 of the RP2040 and the user button
+from GPIO11 to GPIO9, with the board layout, Gerber `.zip` and IPC netlist
+regenerated. This revision of the shield has not been manufactured or tested
+yet (status on 17 December 2026), and its schematic PDF still shows the
+previous pin assignment; see
+[`electronics/README.md`](./electronics/README.md) for the pin table.
+`mechanical/` is unchanged since release `biorxiv-v1`.
+
 ## Licence
 
 CERN Open Hardware Licence Version 2 — Strongly Reciprocal

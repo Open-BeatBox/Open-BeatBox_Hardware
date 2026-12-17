@@ -5222,16 +5222,6 @@
 	)
 	(wire
 		(pts
-			(xy 224.79 72.39) (xy 171.45 72.39)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "04febd27-c504-47ee-8476-3b0132a2e297")
-	)
-	(wire
-		(pts
 			(xy 110.49 99.06) (xy 110.49 100.33)
 		)
 		(stroke
@@ -5299,6 +5289,16 @@
 			(type default)
 		)
 		(uuid "0831ef7b-f0e3-452f-89bb-b82219e463bf")
+	)
+	(wire
+		(pts
+			(xy 171.45 67.31) (xy 224.79 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0a1cb21d-17a1-44d8-9d51-914d9780ba0e")
 	)
 	(bus
 		(pts
@@ -5772,7 +5772,7 @@
 	)
 	(wire
 		(pts
-			(xy 186.69 67.31) (xy 171.45 67.31)
+			(xy 186.69 72.39) (xy 171.45 72.39)
 		)
 		(stroke
 			(width 0)
@@ -6582,7 +6582,7 @@
 	)
 	(wire
 		(pts
-			(xy 224.79 31.75) (xy 224.79 72.39)
+			(xy 224.79 31.75) (xy 224.79 67.31)
 		)
 		(stroke
 			(width 0)
@@ -7374,7 +7374,7 @@
 	)
 	(hierarchical_label "I2C_SCL"
 		(shape output)
-		(at 186.69 67.31 0)
+		(at 186.69 72.39 0)
 		(effects
 			(font
 				(size 1.27 1.27)
