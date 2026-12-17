@@ -4,6 +4,66 @@ This repository contains the complete electronic design files for the Beatbox pr
 
 ---
 
+### Source revision and status
+
+These files match the folder `03_ECAD_files` of the ICM GitLab project `icm-institute/rnd/projects/burguiere_beatbox_website` at commit `3732b3de06b0492acb5cdbed768535dbfaff7d20` on its `main` branch (4 December 2026, "FIX: RTC I2C_SCL pin moved to IO11. user button is now on IO9"). This README is the only file of this folder that differs from that commit.
+
+- Compared with release `biorxiv-v1`, only BB_RPI_shield_V1 changed: `BB_RPI_shield_V1.kicad_pcb`, `mcu.kicad_sch`, `production/BB_RPI_shield_V1.zip` (Gerber and drill files regenerated on 4 December 2026) and `production/netlist.ipc`. The seven other boards, the `STEPs/` models and the pictures are unchanged.
+- This revision of BB_RPI_shield_V1 has not been manufactured or tested yet (status on 17 December 2026).
+- `BB_RPI_shield_V1/BB_RPI_shield_V1.pdf` was not exported again: its MCU page still shows the previous pin assignment (`I2C_SCL` on GPIO9). For this board, the KiCad files and the table below are the reference.
+- `STEPs/BB_RPI_shield.step` was exported before this change (STEP header date 8 July 2026). No component moved on the board in this revision.
+
+#### BB_RPI_shield_V1 – changes in this revision
+
+| Signal | Before (release `biorxiv-v1`) | Now |
+| --- | --- | --- |
+| RTC `I2C_SCL` (DS3231S U601 pin 16, pull-up R601) | GPIO9 (RP2040 pin 12) | GPIO11 (RP2040 pin 14) |
+| User button SW202 (through R203, with C214) | GPIO11 (RP2040 pin 14) | GPIO9 (RP2040 pin 12) |
+| RTC `I2C_SDA` (DS3231S U601 pin 15, pull-up R602) | GPIO10 (RP2040 pin 13) | GPIO10 (unchanged) |
+
+The value of R210 (module ID divider on GPIO29) in the PCB file changed from 33k to 100k, which is the value the schematic and `production/bom.csv` already had. No footprint moved, and `production/bom.csv`, `production/positions.csv` and `production/designators.csv` are unchanged.
+
+#### BB_RPI_shield_V1 – RP2040 (U203) pin assignment
+
+Read from the pad nets of U203 in `BB_RPI_shield_V1.kicad_pcb`; `production/netlist.ipc` has the same nets.
+
+| GPIO | Net | Connected to |
+| --- | --- | --- |
+| GPIO0 | `/MCU/UART_RX` | FT234XD U405 `RXD` |
+| GPIO1 | `/MCU/UART_TX` | FT234XD U405 `TXD` |
+| GPIO2 | `/MCU/UART_RTS` | FT234XD U405 `RTS` |
+| GPIO3 | `/MCU/UART_CTS` | FT234XD U405 `CTS` |
+| GPIO4 | `/MCU/MEMORY.MISO` | microSD J501 `DAT0` |
+| GPIO5 | `/MCU/MEMORY.CS` | microSD J501 `DAT3/CD` |
+| GPIO6 | `/MCU/MEMORY.SCLK` | microSD J501 `CLK` |
+| GPIO7 | `/MCU/MEMORY.MOSI` | microSD J501 `CMD` |
+| GPIO8 | `/CAN bus/CAN.MISO` | MCP25625 U301 |
+| GPIO9 | `Net-(U203-GPIO9)` | user button SW202 through R203 |
+| GPIO10 | `/MCU/I2C_SDA` | RTC DS3231S U601 `SDA` |
+| GPIO11 | `/MCU/I2C_SCL` | RTC DS3231S U601 `SCL` |
+| GPIO12 | `/MCU/MEMORY.CD` | microSD J501 `CD` (card detect) |
+| GPIO13 | not connected | |
+| GPIO14 | `/CAN bus/CAN.SCK` | MCP25625 U301 |
+| GPIO15 | `/CAN bus/CAN.MOSI` | MCP25625 U301 |
+| GPIO16 | `/CAN bus/CAN.STANDBY` | MCP25625 U301 |
+| GPIO17 | `/CAN bus/CAN.TX0_RST` | MCP25625 U301 |
+| GPIO18 | `/CAN bus/CAN.RESET` | MCP25625 U301 |
+| GPIO19 | `/CAN bus/CAN.CS` | MCP25625 U301 |
+| GPIO20 | not connected | |
+| GPIO21 | not connected | |
+| GPIO22 | `/CAN bus/CAN.INTERRUPT` | MCP25625 U301 |
+| GPIO23 | `/CAN bus/CAN.RX0_BF` | MCP25625 U301 |
+| GPIO24 | `Net-(U202-A)` | 74LVC1T45 U202 `A` (level shifter of the BNC connector J202) |
+| GPIO25 | `Net-(U202-DIR)` | 74LVC1T45 U202 `DIR` |
+| GPIO26 | `/MCU/USB_detect` | FT234XD U405 `3V3OUT`, `VCCIO` and `RESET` |
+| GPIO27 | `Net-(D203-A)` | LED D203 (150060GS75000) |
+| GPIO28 | `Net-(D204-A)` | LED D204 (150060YS75000) |
+| GPIO29 | `Net-(U203-GPIO29_ADC3)` | module ID divider R209 (to +3.3V, not populated) / R210 (to GND) |
+
+SW201 is the reset button (`NRST`) and SW203 the BOOTSEL button.
+
+---
+
 ### Files structure
 
 All modules in this project use simple PCBs built around the RP2040 microcontroller, selected for its user-friendly USB programming (drag-and-drop code file), support for both C/C++ and Python, and a wealth of open-source libraries. Communication between modules is handled by the CAN bus protocol, using the MCP25625-E/SS controller for reliable, high-speed, and robust connectivity. Each PCB shares the same core circuit design, making it easy to customize or expand by adding only the components needed for each specific function.
