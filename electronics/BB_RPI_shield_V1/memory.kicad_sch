@@ -2221,6 +2221,17 @@
 				)
 			)
 		)
+		(property "JLC Part" ""
+			(at 124.46 116.84 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "d687dadb-cf78-4324-a087-cd3c10b4d307")
 		)
@@ -2329,6 +2340,17 @@
 		)
 		(property "JLCPCB Part" "C78439"
 			(at 156.21 116.84 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC Part" ""
+			(at 156.21 116.84 90)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2531,6 +2553,17 @@
 				)
 			)
 		)
+		(property "JLC Part" ""
+			(at 186.69 116.84 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "1f93a168-ca24-4d0c-8a65-62f6ef94a014")
 		)
@@ -2639,6 +2672,17 @@
 		)
 		(property "JLCPCB Part" "C78439"
 			(at 135.89 116.84 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC Part" ""
+			(at 135.89 116.84 90)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2763,6 +2807,17 @@
 				)
 			)
 		)
+		(property "JLC Part" ""
+			(at 146.05 116.84 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "70314a0e-3188-4948-973a-4d2ef8d6c76a")
 		)
@@ -2846,6 +2901,17 @@
 				)
 			)
 		)
+		(property "JLC Part" ""
+			(at 158.75 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "fe3df93e-a6a3-4862-a3c8-ed268af5cea0")
 		)
@@ -2919,6 +2985,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 147.32 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC Part" ""
 			(at 147.32 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -3202,6 +3279,17 @@
 				)
 			)
 		)
+		(property "JLC Part" ""
+			(at 72.39 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "16807611-85c8-4f62-bb3d-001e52a4195c")
 		)
@@ -3299,6 +3387,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 187.96 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC Part" ""
 			(at 187.96 67.31 0)
 			(hide yes)
 			(show_name no)
@@ -3413,6 +3512,17 @@
 			)
 		)
 		(property "JLCPCB Part" "C22440024"
+			(at 99.06 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC Part" ""
 			(at 99.06 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -3583,6 +3693,17 @@
 				)
 			)
 		)
+		(property "JLC Part" ""
+			(at 99.06 78.74 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "0827f58e-1e69-47be-9256-228c0124f6cb")
 		)
@@ -3656,6 +3777,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 125.73 67.31 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC Part" ""
 			(at 125.73 67.31 0)
 			(hide yes)
 			(show_name no)

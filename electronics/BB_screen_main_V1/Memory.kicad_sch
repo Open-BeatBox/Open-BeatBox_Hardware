@@ -389,7 +389,7 @@
 					)
 				)
 			)
-			(property "JLC Part" "C97521 "
+			(property "JLCPCB Part" "C97521 "
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1384,6 +1384,17 @@
 				)
 			)
 		)
+		(property "JLC Part" ""
+			(at 132.08 71.12 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "9dabea71-03b0-485f-bdd0-5aaaa32d78bc")
 		)
@@ -1544,6 +1555,17 @@
 				)
 			)
 		)
+		(property "JLC Part" ""
+			(at 115.57 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "e24b625a-a147-4570-a632-dc1178494359")
 		)
@@ -1647,7 +1669,18 @@
 				)
 			)
 		)
-		(property "JLC Part" "C97521 "
+		(property "JLCPCB Part" "C97521 "
+			(at 127 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC Part" ""
 			(at 127 87.63 0)
 			(hide yes)
 			(show_name no)

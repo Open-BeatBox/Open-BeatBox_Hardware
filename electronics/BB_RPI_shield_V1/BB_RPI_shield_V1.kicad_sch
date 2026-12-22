@@ -290,6 +290,17 @@
 				)
 			)
 		)
+		(property "JLC Part" ""
+			(at 30.48 139.7 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(instances
 			(project "BB_RPI_shield_V1"
 				(path "/e187e0e6-61da-4d1f-b870-9321b3f7e585"
@@ -366,6 +377,17 @@
 				)
 			)
 		)
+		(property "JLC Part" ""
+			(at 30.48 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(instances
 			(project "BB_RPI_shield_V1"
 				(path "/e187e0e6-61da-4d1f-b870-9321b3f7e585"
@@ -432,6 +454,17 @@
 			)
 		)
 		(property "Description" "Mounting Hole without connection"
+			(at 30.48 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC Part" ""
 			(at 30.48 146.05 0)
 			(hide yes)
 			(show_name no)

@@ -350,7 +350,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "~"
+			(property "Datasheet" ""
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -387,6 +387,16 @@
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "JLCPCB Part" "C19077344"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -844,7 +854,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "~"
+			(property "Datasheet" ""
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -881,6 +891,16 @@
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "JLCPCB Part" "C141882"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -1367,6 +1387,17 @@
 				)
 			)
 			(property "Manufacturer" "Microchip"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "JLCPCB Part" "C184944"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1993,6 +2024,7 @@
 				(at 17.78 -12.192 0)
 				(show_name no)
 				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -2001,6 +2033,17 @@
 			)
 			(property "Manufacturer" "onsemi"
 				(at 16.51 -1.27 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "JLCPCB Part" "C128609"
+				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -2258,6 +2301,7 @@
 				(at -0.762 16.51 0)
 				(show_name no)
 				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -2266,6 +2310,17 @@
 			)
 			(property "Manufacturer" "Murata"
 				(at -1.524 9.652 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "JLCPCB Part" "C1870467"
+				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -2647,6 +2702,17 @@
 					)
 				)
 			)
+			(property "JLCPCB Part" "C343989"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
 			(property "ki_keywords" "esd tvs unidirectional diode"
 				(at 0 0 0)
 				(show_name no)
@@ -2885,7 +2951,7 @@
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "TP"
-				(at 0 6.858 0)
+				(at 0 7.366 90)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -5194,6 +5260,7 @@
 		)
 		(property "MPN" "MMBZ27VCLT1G"
 			(at 184.277 97.79 90)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5204,6 +5271,17 @@
 		)
 		(property "Manufacturer" "onsemi"
 			(at 185.42 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part" "C128609"
+			(at 184.15 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5773,6 +5851,7 @@
 		)
 		(property "MPN" "CSTNE16M0VH3L000R0"
 			(at 143.51 142.24 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5783,6 +5862,17 @@
 		)
 		(property "Manufacturer" "Murata"
 			(at 141.986 137.668 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part" "C1870467"
+			(at 143.51 147.32 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5969,6 +6059,17 @@
 			)
 		)
 		(property "Manufacturer" "onsemi"
+			(at 218.44 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part" "C343989"
 			(at 218.44 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -6869,6 +6970,17 @@
 				)
 			)
 		)
+		(property "JLCPCB Part" "C343989"
+			(at 218.44 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "b39e0814-e794-4921-81fc-a6bfa6a58e7f")
 		)
@@ -7326,7 +7438,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 60.96 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -7361,6 +7473,16 @@
 		(property "Manufacturer" "Amphenol"
 			(at 60.96 52.07 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part" "C19077344"
+			(at 60.96 52.07 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8021,6 +8143,7 @@
 		)
 		(property "MPN" "MMBZ27VCLT1G"
 			(at 184.277 120.65 90)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8031,6 +8154,17 @@
 		)
 		(property "Manufacturer" "onsemi"
 			(at 185.42 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part" "C128609"
+			(at 184.15 127 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8180,7 +8314,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 247.65 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -8215,6 +8349,16 @@
 		(property "Manufacturer" "Amphenol"
 			(at 247.65 52.07 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part" "C141882"
+			(at 247.65 52.07 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8972,6 +9116,17 @@
 			)
 		)
 		(property "Manufacturer" "Microchip"
+			(at 105.41 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part" "C184944"
 			(at 105.41 134.62 0)
 			(hide yes)
 			(show_name no)

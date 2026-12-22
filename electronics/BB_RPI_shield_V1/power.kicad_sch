@@ -3348,6 +3348,17 @@
 					)
 				)
 			)
+			(property "JLCPCB Part" "C233383"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
 			(property "ki_keywords" "esd tvs unidirectional diode"
 				(at 0 0 0)
 				(show_name no)
@@ -6404,6 +6415,17 @@
 				)
 			)
 		)
+		(property "JLC Part" ""
+			(at 87.63 166.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "51787b5f-de25-4368-8cc9-a21ea49aaef9")
 		)
@@ -6507,6 +6529,17 @@
 		)
 		(property "JLCPCB Part" "C5342047"
 			(at 151.13 152.4 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC Part" ""
+			(at 151.13 152.4 90)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6630,6 +6663,17 @@
 				)
 			)
 		)
+		(property "JLC Part" ""
+			(at 69.85 73.66 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "9e39b8c4-fde9-4ace-82c7-2bf5318ef300")
 		)
@@ -6702,6 +6746,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 135.89 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC Part" ""
 			(at 135.89 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -6950,6 +7005,17 @@
 				)
 			)
 		)
+		(property "JLC Part" ""
+			(at 119.38 36.83 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "cc7bdfe7-feba-4d0f-9bfb-1f2669939d36")
 		)
@@ -7145,6 +7211,17 @@
 				)
 			)
 		)
+		(property "JLC Part" ""
+			(at 190.5 43.18 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "74e6ce29-be1a-4ce3-b94c-5022ac926b10")
 		)
@@ -7251,6 +7328,17 @@
 		)
 		(property "JLCPCB Part" "C20345394"
 			(at 63.5 92.71 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC Part" ""
+			(at 63.5 92.71 90)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7531,6 +7619,17 @@
 				)
 			)
 		)
+		(property "JLC Part" ""
+			(at 67.31 26.67 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "9e39b8c4-fde9-4ace-82c7-2bf5318ef301")
 		)
@@ -7716,6 +7815,17 @@
 		)
 		(property "JLCPCB Part" "C20345394"
 			(at 50.8 44.45 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC Part" ""
+			(at 50.8 44.45 90)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7996,6 +8106,17 @@
 				)
 			)
 		)
+		(property "JLC Part" ""
+			(at 210.82 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "5"
 			(uuid "d912ba79-f150-4d33-b86a-ad0b95a45c8e")
 		)
@@ -8169,6 +8290,17 @@
 				)
 			)
 		)
+		(property "JLC Part" ""
+			(at 270.51 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "e05726c7-7e0f-458d-8b06-4fe92edc04e3")
 		)
@@ -8328,6 +8460,17 @@
 				)
 			)
 		)
+		(property "JLC Part" ""
+			(at 111.76 86.36 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "d9a29019-34c1-408a-9a32-238ec3968f33")
 		)
@@ -8400,6 +8543,17 @@
 			)
 		)
 		(property "Description" "test point"
+			(at 144.78 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC Part" ""
 			(at 144.78 187.96 0)
 			(hide yes)
 			(show_name no)
@@ -8568,6 +8722,17 @@
 				)
 			)
 		)
+		(property "JLC Part" ""
+			(at 271.78 92.71 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "b55123e9-f4f0-4bfe-b019-d5ec02775c10")
 		)
@@ -8671,6 +8836,17 @@
 		)
 		(property "JLCPCB Part" "C2070789"
 			(at 127 154.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC Part" ""
+			(at 127 154.94 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8812,6 +8988,17 @@
 				)
 			)
 		)
+		(property "JLC Part" ""
+			(at 25.4 154.94 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "3"
 			(uuid "937441d3-a66c-4236-8fb9-e6d1f1966850")
 		)
@@ -8887,6 +9074,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 101.6 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC Part" ""
 			(at 101.6 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -9058,6 +9256,17 @@
 				)
 			)
 		)
+		(property "JLC Part" ""
+			(at 177.8 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "37b87f2e-e27c-4fac-b579-667406913fab")
 		)
@@ -9210,6 +9419,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 162.56 166.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC Part" ""
 			(at 162.56 166.37 0)
 			(hide yes)
 			(show_name no)
@@ -9490,6 +9710,17 @@
 				)
 			)
 		)
+		(property "JLC Part" ""
+			(at 257.81 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "4"
 			(uuid "8e930607-25c4-4b1c-b162-d5d6fa3ac872")
 		)
@@ -9650,6 +9881,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 242.57 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC Part" ""
 			(at 242.57 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -10089,6 +10331,17 @@
 				)
 			)
 		)
+		(property "JLC Part" ""
+			(at 24.13 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "A6"
 			(uuid "9b7e2bee-d6ba-481f-b050-7b9f869cd711")
 		)
@@ -10373,6 +10626,17 @@
 				)
 			)
 		)
+		(property "JLC Part" ""
+			(at 162.56 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "32ac64ea-17a2-4579-ae61-a771330b459b")
 		)
@@ -10444,6 +10708,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 119.38 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC Part" ""
+			(at 119.38 39.37 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10526,6 +10801,17 @@
 		)
 		(property "Description" "test point"
 			(at 182.88 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC Part" ""
+			(at 182.88 134.62 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10693,6 +10979,28 @@
 				)
 			)
 		)
+		(property "JLCPCB Part" "C132158"
+			(at 154.94 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC Part" ""
+			(at 154.94 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "7"
 			(uuid "8ff50647-98a4-4c14-8d79-6a670e97e0e1")
 		)
@@ -10797,6 +11105,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 111.76 83.82 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC Part" ""
+			(at 111.76 83.82 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10958,6 +11277,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 100.33 25.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC Part" ""
 			(at 100.33 25.4 0)
 			(hide yes)
 			(show_name no)
@@ -11206,6 +11536,17 @@
 				)
 			)
 		)
+		(property "JLC Part" ""
+			(at 46.99 73.66 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "d48459ca-8860-4f57-823f-6f012332aeb1")
 		)
@@ -11388,7 +11729,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp no)
+		(dnp yes)
 		(uuid "c1df83e1-e793-4bb1-bc95-b8c7283aa1f1")
 		(property "Reference" "LG401"
 			(at 187.706 49.276 0)
@@ -11457,6 +11798,17 @@
 		)
 		(property "Manufacturer" "Dialight"
 			(at 170.434 26.416 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC Part" ""
+			(at 190.5 52.07 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11621,6 +11973,17 @@
 				)
 			)
 		)
+		(property "JLC Part" ""
+			(at 190.5 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "a926fdf2-4131-4969-adfd-17a46b15634d")
 		)
@@ -11692,6 +12055,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 45.72 29.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC Part" ""
+			(at 45.72 29.21 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -11783,6 +12157,17 @@
 				)
 			)
 		)
+		(property "JLC Part" ""
+			(at 52.07 138.43 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "4e09d239-1f0a-4161-92d4-62dbbef76c02")
 		)
@@ -11852,6 +12237,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 105.41 166.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC Part" ""
 			(at 105.41 166.37 0)
 			(hide yes)
 			(show_name no)
@@ -11933,6 +12329,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 46.99 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC Part" ""
+			(at 46.99 76.2 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -12093,6 +12500,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 195.58 74.93 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC Part" ""
 			(at 195.58 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -12295,6 +12713,17 @@
 				)
 			)
 		)
+		(property "JLC Part" ""
+			(at 57.15 92.71 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "8165ffc8-ba72-42a5-961e-db4eda2ff479")
 		)
@@ -12399,6 +12828,17 @@
 			)
 		)
 		(property "JLCPCB Part" "C2869734"
+			(at 209.55 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC Part" ""
 			(at 209.55 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -12525,6 +12965,28 @@
 				)
 			)
 		)
+		(property "JLCPCB Part" "C233383"
+			(at 40.64 156.21 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC Part" ""
+			(at 40.64 156.21 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "bd710636-edde-46da-9135-57cacbb1c309")
 		)
@@ -12629,6 +13091,17 @@
 			)
 		)
 		(property "JLCPCB Part" "C393939"
+			(at 24.13 36.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC Part" ""
 			(at 24.13 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -13035,6 +13508,17 @@
 				)
 			)
 		)
+		(property "JLC Part" ""
+			(at 57.15 44.45 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "8165ffc8-ba72-42a5-961e-db4eda2ff47a")
 		)
@@ -13117,6 +13601,17 @@
 				)
 			)
 		)
+		(property "JLC Part" ""
+			(at 95.25 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "35502af7-de3a-4a84-ba18-7c9a15d4093d")
 		)
@@ -13188,6 +13683,17 @@
 		)
 		(property "Description" "Resistor"
 			(at 45.72 26.67 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC Part" ""
+			(at 45.72 26.67 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -13358,6 +13864,17 @@
 				)
 			)
 		)
+		(property "JLC Part" ""
+			(at 196.85 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "9b6f419a-fab2-4110-ab4a-079706d29dd7")
 		)
@@ -13508,6 +14025,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 96.52 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC Part" ""
 			(at 96.52 52.07 0)
 			(hide yes)
 			(show_name no)

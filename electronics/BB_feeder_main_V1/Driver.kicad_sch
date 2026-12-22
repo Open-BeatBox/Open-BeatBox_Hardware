@@ -393,6 +393,17 @@
 					)
 				)
 			)
+			(property "JLCPCB Part" "C38437"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
 			(property "ki_keywords" "Contrôleurs et pilotes de moteur / de mouvement / d'allumage MICROSTEPPING DRIVER w/TRANSLATOR and OCP"
 				(at 0 0 0)
 				(show_name no)
@@ -1043,6 +1054,17 @@
 					)
 				)
 			)
+			(property "JLCPCB Part" "C494839"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
 			(property "ki_keywords" "cap capacitor"
 				(at 0 0 0)
 				(show_name no)
@@ -1067,8 +1089,8 @@
 			)
 			(symbol "C_EEE-FN1V680UP_0_1"
 				(rectangle
-					(start -2.286 0.508)
-					(end 2.286 1.016)
+					(start -2.286 1.016)
+					(end 2.286 0.508)
 					(stroke
 						(width 0)
 						(type default)
@@ -1238,11 +1260,10 @@
 					)
 				)
 			)
-			(property "JLC Part" "C505275"
+			(property "JLCPCB Part" "C505275"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
-				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -1277,7 +1298,7 @@
 					(end 3.81 -3.81)
 					(stroke
 						(width 0.254)
-						(type default)
+						(type solid)
 					)
 					(fill
 						(type background)
@@ -1393,7 +1414,7 @@
 					)
 				)
 			)
-			(property "Value" "Conn_Screw_Terminal_04_P3.5"
+			(property "Value" "Screw_Terminal"
 				(at 0 -7.62 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1403,7 +1424,7 @@
 					)
 				)
 			)
-			(property "Footprint" ""
+			(property "Footprint" "Pierrelib:Conn_DB125-3.5-4P-GN-S"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1436,7 +1457,7 @@
 					)
 				)
 			)
-			(property "MPN" "20020327-C041B01LF"
+			(property "MPN" "DB125-3.5-4P-GN-S "
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1447,7 +1468,7 @@
 					)
 				)
 			)
-			(property "Manufacturer" "Amphenol"
+			(property "Manufacturer" " DORABO"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1458,11 +1479,10 @@
 					)
 				)
 			)
-			(property "JLC Part" "C2757925"
+			(property "JLCPCB Part" "C2757925 "
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
-				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -3185,7 +3205,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" ""
 			(at 194.0052 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -3346,7 +3366,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" ""
 			(at 153.3652 90.17 0)
 			(hide yes)
 			(show_name no)
@@ -3562,6 +3582,17 @@
 				)
 			)
 		)
+		(property "JLCPCB Part" "C494839"
+			(at 229.87 39.37 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "754cedb7-9967-43ef-9438-91a6473a2e3e")
 		)
@@ -3687,7 +3718,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" ""
 			(at 80.01 49.022 90)
 			(hide yes)
 			(show_name no)
@@ -3769,7 +3800,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" ""
 			(at 177.4952 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -3851,7 +3882,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" ""
 			(at 151.4348 41.91 0)
 			(hide yes)
 			(show_name no)
@@ -4009,7 +4040,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" ""
 			(at 80.01 54.102 90)
 			(hide yes)
 			(show_name no)
@@ -4091,7 +4122,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" ""
 			(at 187.198 81.28 90)
 			(hide yes)
 			(show_name no)
@@ -4228,9 +4259,8 @@
 				)
 			)
 		)
-		(property "JLC Part" "C505275"
+		(property "JLCPCB Part" "C505275"
 			(at 111.76 137.16 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -4528,7 +4558,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" ""
 			(at 153.3652 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -4845,7 +4875,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
+		(property "Footprint" ""
 			(at 210.5152 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -5006,7 +5036,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" ""
 			(at 144.018 111.76 90)
 			(hide yes)
 			(show_name no)
@@ -5086,7 +5116,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" ""
 			(at 93.98 47.498 90)
 			(hide yes)
 			(show_name no)
@@ -5166,7 +5196,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" ""
 			(at 90.17 33.9852 0)
 			(hide yes)
 			(show_name no)
@@ -5248,7 +5278,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" ""
 			(at 102.108 39.37 90)
 			(hide yes)
 			(show_name no)
@@ -5464,6 +5494,17 @@
 				)
 			)
 		)
+		(property "JLCPCB Part" "C38437"
+			(at 125.73 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "2c1555b3-f930-47fb-b66b-60e356507b35")
 		)
@@ -5591,7 +5632,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" ""
 			(at 80.01 51.562 90)
 			(hide yes)
 			(show_name no)
@@ -5910,7 +5951,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" ""
 			(at 76.708 147.32 90)
 			(hide yes)
 			(show_name no)
@@ -5992,7 +6033,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_PT-1,5-4-3.5-H_1x04_P3.50mm_Horizontal"
+		(property "Footprint" "Pierrelib:Conn_DB125-3.5-4P-GN-S"
 			(at 161.29 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -6025,7 +6066,7 @@
 				)
 			)
 		)
-		(property "MPN" "20020327-C041B01LF"
+		(property "MPN" "DB125-3.5-4P-GN-S "
 			(at 161.29 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -6036,7 +6077,7 @@
 				)
 			)
 		)
-		(property "Manufacturer" "Amphenol"
+		(property "Manufacturer" " DORABO"
 			(at 161.29 57.15 0)
 			(hide yes)
 			(show_name no)
@@ -6047,9 +6088,8 @@
 				)
 			)
 		)
-		(property "JLC Part" "C2757925"
+		(property "JLCPCB Part" "C2757925 "
 			(at 161.29 57.15 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6192,7 +6232,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" ""
 			(at 177.038 81.28 90)
 			(hide yes)
 			(show_name no)

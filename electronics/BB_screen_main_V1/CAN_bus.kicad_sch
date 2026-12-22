@@ -350,7 +350,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "~"
+			(property "Datasheet" ""
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -393,11 +393,10 @@
 					)
 				)
 			)
-			(property "JLC Part" "C19077344"
+			(property "JLCPCB Part" "C19077344"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
-				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -855,7 +854,7 @@
 					)
 				)
 			)
-			(property "Datasheet" "~"
+			(property "Datasheet" ""
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -898,7 +897,7 @@
 					)
 				)
 			)
-			(property "JLC Part" "C141882"
+			(property "JLCPCB Part" "C141882"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1398,7 +1397,7 @@
 					)
 				)
 			)
-			(property "JLC Part" "C184944"
+			(property "JLCPCB Part" "C184944"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2025,6 +2024,7 @@
 				(at 17.78 -12.192 0)
 				(show_name no)
 				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -2042,7 +2042,7 @@
 					)
 				)
 			)
-			(property "JLC Part" "C128609"
+			(property "JLCPCB Part" "C128609"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2301,6 +2301,7 @@
 				(at -0.762 16.51 0)
 				(show_name no)
 				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -2318,7 +2319,7 @@
 					)
 				)
 			)
-			(property "JLC Part" "C1870467"
+			(property "JLCPCB Part" "C1870467"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2701,7 +2702,7 @@
 					)
 				)
 			)
-			(property "JLC Part" "C343989"
+			(property "JLCPCB Part" "C343989"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2826,7 +2827,7 @@
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "TP"
-				(at 0 6.858 0)
+				(at 0 7.493 90)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -2879,6 +2880,17 @@
 					)
 				)
 			)
+			(property "Symbol Name" "TestPoint_SMD"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
 			(property "ki_keywords" "test point tp"
 				(at 0 0 0)
 				(show_name no)
@@ -2901,20 +2913,18 @@
 					)
 				)
 			)
-			(symbol "TestPoint_SMD_0_1"
+			(symbol "TestPoint_SMD_1_1"
 				(circle
 					(center 0 3.302)
 					(radius 0.762)
 					(stroke
 						(width 0)
-						(type default)
+						(type solid)
 					)
 					(fill
 						(type none)
 					)
 				)
-			)
-			(symbol "TestPoint_SMD_1_1"
 				(pin passive line
 					(at 0 0 90)
 					(length 2.54)
@@ -2950,7 +2960,7 @@
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "TP"
-				(at 0 6.858 0)
+				(at 0 7.366 90)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -5238,6 +5248,17 @@
 				)
 			)
 		)
+		(property "JLC Part" ""
+			(at 110.49 100.33 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "ac0106b4-460d-4602-bc3d-7df28f52235c")
 		)
@@ -5310,6 +5331,28 @@
 		)
 		(property "Description" "test point"
 			(at 68.58 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Symbol Name" "TestPoint_SMD"
+			(at 68.58 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC Part" ""
+			(at 68.58 111.76 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5398,6 +5441,17 @@
 				)
 			)
 		)
+		(property "JLC Part" ""
+			(at 140.97 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "2dda7917-5fb6-41d4-af98-fdd5b745988d")
 		)
@@ -5470,6 +5524,28 @@
 		)
 		(property "Description" "test point"
 			(at 195.58 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Symbol Name" "TestPoint_SMD"
+			(at 195.58 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC Part" ""
+			(at 195.58 85.09 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5626,6 +5702,17 @@
 		)
 		(property "Description" "test point"
 			(at 203.2 34.29 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC Part" ""
+			(at 203.2 34.29 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5792,6 +5879,17 @@
 				)
 			)
 		)
+		(property "JLC Part" ""
+			(at 140.97 113.03 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "b933dc6d-5a37-443b-9914-082f7ca3f8c3")
 		)
@@ -5851,7 +5949,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 243.84 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -5894,8 +5992,19 @@
 				)
 			)
 		)
-		(property "JLC Part" "C141882"
+		(property "JLCPCB Part" "C141882"
 			(at 243.84 55.88 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC Part" ""
+			(at 243.84 55.88 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6005,6 +6114,17 @@
 				)
 			)
 		)
+		(property "JLC Part" ""
+			(at 153.67 107.95 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "b3f60ba8-19cc-45a2-9193-414e1d8c4a34")
 		)
@@ -6086,6 +6206,28 @@
 				)
 			)
 		)
+		(property "Symbol Name" "TestPoint_SMD"
+			(at 76.2 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC Part" ""
+			(at 76.2 111.76 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "ea918d02-3d28-4a32-8396-c191da263d98")
 		)
@@ -6153,6 +6295,17 @@
 		)
 		(property "Description" "Unpolarized capacitor"
 			(at 92.71 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC Part" ""
+			(at 92.71 100.33 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6244,6 +6397,17 @@
 				)
 			)
 		)
+		(property "JLC Part" ""
+			(at 54.61 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "ff9426b0-508c-4970-980a-11f5ee40dcb0")
 		)
@@ -6316,6 +6480,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 50.8 165.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC Part" ""
 			(at 50.8 165.1 0)
 			(hide yes)
 			(show_name no)
@@ -6411,6 +6586,7 @@
 		)
 		(property "MPN" "MMBZ27VCLT1G"
 			(at 180.467 124.46 90)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6430,8 +6606,19 @@
 				)
 			)
 		)
-		(property "JLC Part" "C128609"
+		(property "JLCPCB Part" "C128609"
 			(at 180.34 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC Part" ""
+			(at 180.34 130.81 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6783,7 +6970,18 @@
 				)
 			)
 		)
-		(property "JLC Part" "C184944"
+		(property "JLCPCB Part" "C184944"
+			(at 101.6 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC Part" ""
 			(at 101.6 138.43 0)
 			(hide yes)
 			(show_name no)
@@ -7033,6 +7231,17 @@
 				)
 			)
 		)
+		(property "JLC Part" ""
+			(at 140.97 123.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "c77aabc2-5ada-4788-b41f-47704aff4766")
 		)
@@ -7213,7 +7422,18 @@
 				)
 			)
 		)
-		(property "JLC Part" "C343989"
+		(property "JLCPCB Part" "C343989"
+			(at 214.63 40.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC Part" ""
 			(at 214.63 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -7385,6 +7605,7 @@
 		)
 		(property "MPN" "CSTNE16M0VH3L000R0"
 			(at 139.7 146.05 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7404,7 +7625,18 @@
 				)
 			)
 		)
-		(property "JLC Part" "C1870467"
+		(property "JLCPCB Part" "C1870467"
+			(at 139.7 151.13 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC Part" ""
 			(at 139.7 151.13 0)
 			(hide yes)
 			(show_name no)
@@ -7655,6 +7887,28 @@
 				)
 			)
 		)
+		(property "Symbol Name" "TestPoint_SMD"
+			(at 73.66 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC Part" ""
+			(at 73.66 111.76 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "96ab7794-135b-46fe-b743-48ed11798152")
 		)
@@ -7754,7 +8008,18 @@
 				)
 			)
 		)
-		(property "JLC Part" "C343989"
+		(property "JLCPCB Part" "C343989"
+			(at 214.63 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC Part" ""
 			(at 214.63 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -7824,7 +8089,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 57.15 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -7867,7 +8132,17 @@
 				)
 			)
 		)
-		(property "JLC Part" "C19077344"
+		(property "JLCPCB Part" "C19077344"
+			(at 57.15 55.88 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC Part" ""
 			(at 57.15 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -8370,6 +8645,17 @@
 				)
 			)
 		)
+		(property "JLC Part" ""
+			(at 92.71 93.98 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "130cd13b-5a48-4c8e-99a1-b38e68ac3c2a")
 		)
@@ -8533,6 +8819,7 @@
 		)
 		(property "MPN" "MMBZ27VCLT1G"
 			(at 180.467 101.6 90)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8552,8 +8839,19 @@
 				)
 			)
 		)
-		(property "JLC Part" "C128609"
+		(property "JLCPCB Part" "C128609"
 			(at 180.34 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC Part" ""
+			(at 180.34 107.95 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8648,6 +8946,17 @@
 				)
 			)
 		)
+		(property "JLC Part" ""
+			(at 58.42 109.22 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "ab9d68f4-ed61-41a9-a438-998e6e8c25de")
 		)
@@ -8729,6 +9038,28 @@
 				)
 			)
 		)
+		(property "Symbol Name" "TestPoint_SMD"
+			(at 198.12 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC Part" ""
+			(at 198.12 85.09 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "97010f18-aca8-408f-a893-ba8e27732072")
 		)
@@ -8798,6 +9129,28 @@
 		)
 		(property "Description" "test point"
 			(at 71.12 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Symbol Name" "TestPoint_SMD"
+			(at 71.12 111.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC Part" ""
+			(at 71.12 111.76 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9033,6 +9386,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 140.97 92.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC Part" ""
 			(at 140.97 92.71 0)
 			(hide yes)
 			(show_name no)

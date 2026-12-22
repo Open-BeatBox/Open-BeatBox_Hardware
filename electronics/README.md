@@ -6,12 +6,14 @@ This repository contains the complete electronic design files for the Beatbox pr
 
 ### Source revision and status
 
-These files match the folder `03_ECAD_files` of the ICM GitLab project `icm-institute/rnd/projects/burguiere_beatbox_website` at commit `3732b3de06b0492acb5cdbed768535dbfaff7d20` on its `main` branch (4 December 2026, "FIX: RTC I2C_SCL pin moved to IO11. user button is now on IO9"). This README is the only file of this folder that differs from that commit.
+These files match the folder `03_ECAD_files` of the ICM GitLab project `icm-institute/rnd/projects/burguiere_beatbox_website` at commit `ded4b8e3122fdc50eab23d60d66f0f1b48ab5376` on its `main` branch (18 December 2026, "BUGFIX: JLCPCB Part numbers fixed"), confirmed by the ICM fab lab on 21 December 2026 as the revision to manufacture for all eight boards. This README is the only file of this folder that differs from that commit.
 
-- Compared with release `biorxiv-v1`, only BB_RPI_shield_V1 changed: `BB_RPI_shield_V1.kicad_pcb`, `mcu.kicad_sch`, `production/BB_RPI_shield_V1.zip` (Gerber and drill files regenerated on 4 December 2026) and `production/netlist.ipc`. The seven other boards, the `STEPs/` models and the pictures are unchanged.
-- This revision of BB_RPI_shield_V1 has not been manufactured or tested yet (status on 17 December 2026).
-- `BB_RPI_shield_V1/BB_RPI_shield_V1.pdf` was not exported again: its MCU page still shows the previous pin assignment (`I2C_SCL` on GPIO9). For this board, the KiCad files and the table below are the reference.
-- `STEPs/BB_RPI_shield.step` was exported before this change (STEP header date 8 July 2026). No component moved on the board in this revision.
+- **Changes since release `biorxiv-v1`:**
+  - **4 December 2026 (`3732b3d`):** on `BB_RPI_shield_V1`, RTC `I2C_SCL` moved from GPIO9 to GPIO11 and the user button from GPIO11 to GPIO9; layout, Gerber archive and IPC netlist regenerated.
+  - **17–18 December 2026 (`ded4b8e`):** JLCPCB/LCSC part numbers corrected across six boards (`BB_RPI_shield_V1`, `BB_feeder_main_V1`, `BB_lighting_V1`, `BB_screen_main_V1`, `BB_IR_light_curtain_V2_38k`, `BB_nosepoke_V1`), wire-colour markings corrected, and production archives regenerated. Specifically: on `BB_RPI_shield_V1`, `U405` (FT234XD) gets `C132158`, `D303`/`D401` get `C233383`, and light pipe `LG401` (`515-1049`) is removed from `bom.csv` and `positions.csv` (to be ordered and fitted by the user); on `BB_feeder_main_V1`, terminal block `J501` footprint/placement is updated with `C2757925` (do not mix old and new production files); on `BB_lighting_V1`, bottom-side DB9 connectors `J401` (`C75752`) and `J402` (`C183530`) are added to `bom.csv` and `positions.csv`; on `BB_IR_light_curtain_V2_38k`, `J1` gets `C161598`; on `BB_nosepoke_V1`, test points `TP301–TP303` are added to `bom.csv`. `BB_feeder_IRBarrier_V1` and `BB_tunnel_V1` are unchanged.
+- Boards from this revision have not been manufactured or tested yet (status on 22 December 2026).
+- `BB_RPI_shield_V1/BB_RPI_shield_V1.pdf` was not exported again: its MCU page still shows the previous pin assignment (`I2C_SCL` on GPIO9). For this board, the KiCad files and the table below are the reference. The RP2040 (U203) pin assignment did not change between `3732b3d` and `ded4b8e`.
+- `STEPs/` models were exported before the December updates.
 
 #### BB_RPI_shield_V1 – changes in this revision
 
@@ -122,26 +124,40 @@ These files are essential for transitioning from design to fabrication and assem
 
 ---
 
+### Confirmed JLCPCB fabrication and assembly settings
+
+Confirmed by the ICM fab lab on 21 December 2026 for commit `ded4b8e`:
+
+- **PCB parameters:** keep all JLCPCB defaults, **except Surface Finish**, which should be set to **LeadFree HASL**.
+- **Board thickness:** **1.6 mm** for all eight boards (including `BB_RPI_shield_V1`).
+- **Assembly sides:**
+  - **`BB_lighting_V1` and `BB_screen_main_V1` require assembly on both sides (Top + Bottom).** JLCPCB can assemble both sides directly. Alternatively, if you prefer to hand-solder the bottom connectors, order **Top Side only** and purchase the bottom connectors separately: `D09P24A4PA00LF` and `D09S24A4PA00LF` (`J401`/`J402` on `BB_lighting_V1`), and `M20-7822046` (`BOM401`/`BOM402` on `BB_screen_main_V1`), or equivalents.
+  - Note that `BB_feeder_IRBarrier_V1` (`U101`) and `BB_nosepoke_V1` (`U501`) also place a through-hole photo-interrupter (`GP1A57HRJ00F`) on the bottom side in `positions.csv`; verify how JLCPCB quotes them or solder them manually.
+- **Passives without an LCSC code:** free choice from JLCPCB's library as long as the package matches (**0603** for standard passives; **1210** for `C405`/`C406` on `BB_RPI_shield_V1`; **1206** for `C504` on `BB_feeder_main_V1`). JLCPCB generally proposes matching references automatically. Bare PCB test points (`TP*`) do not need to be populated.
+- **User-fitted light pipe:** the Dialight **`515-1049`** light pipe (`LG401` on `BB_RPI_shield_V1`) is not included in the PCB assembly BOM and must be ordered and fitted by the user.
+
+For a full step-by-step walkthrough with a board calculator, see the [PCB ordering guide](https://open-beatbox.github.io/docs/manual/hardware/ordering-pcbs.html).
+
 ### Ordering bare PCB
 
 This option includes fabrication only (no assembly).
 
 - Step 1 — Upload Gerber .zip file to JLCPCB and verify the board preview.
-- Step 2 — Configure PCB Parameters (you can mostly keep the default parameters, it is possible to set a custom thickness and color) (we recommend selecting the LeadFree HASL finish)
-- Step 4 — Final Checks: verify quantity and pricing, confirm manufacturing options
+- Step 2 — Configure PCB Parameters: keep all defaults, confirm **1.6 mm** thickness, and set **Surface Finish** to **LeadFree HASL**.
+- Step 3 — Final Checks: verify quantity and pricing, confirm manufacturing options.
 
 ### Ordering assembled PCB
 
-This option includes fabrication and assembly and is recommended for this project
+This option includes fabrication and assembly and is recommended for this project.
 
 - Step 1 — Upload files
 Upload the Gerber .zip file and verify the board preview.
 
-- Step 2 — Configure PCB parameters (same as for bare PCB)
+- Step 2 — Configure PCB parameters: keep all defaults, confirm **1.6 mm** thickness, and set **Surface Finish** to **LeadFree HASL**.
 
-- Step 3 — Enable PCB Assembly and select the assembly side(s).
+- Step 3 — Enable PCB Assembly and select the assembly side(s) (**Both Sides** for `BB_lighting_V1` and `BB_screen_main_V1`, or **Top Side** if hand-soldering the bottom connectors listed above).
 
-- Step 4 — Upload bom.csv and positions.csv . Check that all components in the selection table are available
+- Step 4 — Upload `bom.csv` and `positions.csv`. Check that all components in the selection table are available. For 0603 passives without an LCSC part number, any matching 0603 part proposed by JLCPCB can be used.
 
 - Step 5 — Verification
 Check component availability, mappings (LCSC), rotations, polarity, and connectors.
@@ -152,14 +168,19 @@ Verify no missing components, review price and lead time.
 
 ### Manual soldering
 
-Some parts such as connectors may not be available and must be ordered separately. For cost saving, some users may even to order bare boards and components separately.
-Those components must be soldered manually according to the standard procedure.
+Some parts must be ordered and fitted separately by the user:
+
+- Light pipe **`515-1049`** (Dialight `515-1049F`, one per `BB_RPI_shield_V1` main board).
+- Optional bottom-side connectors if you choose Top-Side-only assembly instead of Both-Sides assembly: **`D09P24A4PA00LF`**, **`D09S24A4PA00LF`** (`BB_lighting_V1` `J401`/`J402`), and **`M20-7822046`** (`BB_screen_main_V1` `BOM401`/`BOM402`), or equivalents.
+
+For cost saving, some users may also order bare boards and components separately and solder them manually according to standard procedure.
 
 ---
 ### Additional Components to order
 
-In addition to the assembled PCBs, you will need several additionnal components such as connectors and cables.
+In addition to the assembled PCBs, you will need several additional components such as connectors, light pipe and cables:
 
+- Light pipe Dialight **515-1049** (`515-1049F`, 1 per box for `BB_RPI_shield_V1`) — ordered and assembled by the user
 - 12V power adapter GST60A12-P1J MEANWELL https://www.mouser.fr/en/ProductDetail/MEAN-WELL/GST60A12-P1J?qs=odmYgEirbwzBCeXKJrW1mg%3D%3D
 - picoblade screen 15134-0300 MOLEX https://www.mouser.fr/en/ProductDetail/Molex/15134-0300?qs=lQAVKuKFhkLBenQanZjZ2Q%3D%3D
 - picoblade tunnel 15134-0606 MOLEX https://www.mouser.fr/en/ProductDetail/Molex/15134-0606?qs=F%2F1Z9SgJL%252BXGHMSsv17LNQ%3D%3D
@@ -168,6 +189,7 @@ In addition to the assembled PCBs, you will need several additionnal components 
 - motor 14HM11-0404S https://www.gotronic.fr/art-moteur-14hm11-0404s-23048.htm?srsltid=AU7gw4VPPmObfX02P8KX7kvqGmsoZfblRJtaHjb1iSWNCiLywOehEnlU
 - mini camera (color camera mini-HD 700TVL 1/3” CMOS NTSC 3.6mm MTV Board Lens Mini CCTV Security Video FPV)
 - usb-c cable for computer connection
+- *(Only if ordering Top-Side-only assembly for `BB_lighting_V1` / `BB_screen_main_V1`)*: bottom connectors `D09P24A4PA00LF` (×1/box), `D09S24A4PA00LF` (×1/box), and `M20-7822046` (×4/box, 2 per screen board) or equivalents
 
 
 
