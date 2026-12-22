@@ -577,8 +577,8 @@
 					)
 				)
 			)
-			(property "JLC Part" "C168855"
-				(at -2.286 -12.446 0)
+			(property "JLCPCB Part" "C168855"
+				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -1402,6 +1402,7 @@
 				(at 0 5.08 0)
 				(show_name no)
 				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -1419,7 +1420,7 @@
 					)
 				)
 			)
-			(property "JLC Part" "C20625731"
+			(property "JLCPCB Part" "C20625731"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1685,6 +1686,7 @@
 				(at 0 -3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -1702,7 +1704,7 @@
 					)
 				)
 			)
-			(property "JLC Part" "C5252984"
+			(property "JLCPCB Part" "C5252984"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1908,6 +1910,7 @@
 				(at 0 -3.81 0)
 				(show_name no)
 				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -1925,7 +1928,7 @@
 					)
 				)
 			)
-			(property "JLC Part" "C6784997"
+			(property "JLCPCB Part" "C6784997"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2141,11 +2144,10 @@
 					)
 				)
 			)
-			(property "JLC Part" "C2040"
+			(property "JLCPCB Part" "C2040"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
-				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -3307,7 +3309,7 @@
 					)
 				)
 			)
-			(property "JLC Part" "C18078070"
+			(property "JLCPCB Part" "C18078070"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3564,7 +3566,7 @@
 					)
 				)
 			)
-			(property "JLC Part" "C22440024"
+			(property "JLCPCB Part" "C22440024"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3762,7 +3764,7 @@
 					)
 				)
 			)
-			(property "JLC Part" "C343989"
+			(property "JLCPCB Part" "C343989"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3954,7 +3956,7 @@
 					)
 				)
 			)
-			(property "JLC Part" "C97521 "
+			(property "JLCPCB Part" "C97521 "
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -7502,7 +7504,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" ""
 			(at 106.68 101.9048 0)
 			(hide yes)
 			(show_name no)
@@ -7617,6 +7619,7 @@
 		)
 		(property "MPN" "150060GS75000"
 			(at 260.35 100.33 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7636,7 +7639,7 @@
 				)
 			)
 		)
-		(property "JLC Part" "C5252984"
+		(property "JLCPCB Part" "C5252984"
 			(at 260.35 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -7695,7 +7698,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" ""
 			(at 202.8952 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -7774,7 +7777,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" ""
 			(at 152.0952 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -7909,8 +7912,8 @@
 				)
 			)
 		)
-		(property "JLC Part" "C168855"
-			(at 239.014 86.106 0)
+		(property "JLCPCB Part" "C168855"
+			(at 241.3 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7978,7 +7981,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" ""
 			(at 85.09 42.672 90)
 			(hide yes)
 			(show_name no)
@@ -8059,7 +8062,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" ""
 			(at 190.1952 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -8195,7 +8198,7 @@
 				)
 			)
 		)
-		(property "JLC Part" "C18078070"
+		(property "JLCPCB Part" "C18078070"
 			(at 269.24 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -8702,7 +8705,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" ""
 			(at 131.1148 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -8863,7 +8866,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" ""
 			(at 246.0752 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -8944,7 +8947,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" ""
 			(at 183.8452 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -9105,7 +9108,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" ""
 			(at 85.598 31.75 90)
 			(hide yes)
 			(show_name no)
@@ -9503,7 +9506,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" ""
 			(at 262.128 30.48 90)
 			(hide yes)
 			(show_name no)
@@ -9584,7 +9587,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" ""
 			(at 126.6952 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -9638,7 +9641,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp yes)
@@ -9666,7 +9669,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Pierrelib:PinHeader_1x03_P2.54mm_Vertical"
+		(property "Footprint" ""
 			(at 62.23 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -9750,7 +9753,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" ""
 			(at 20.6248 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -9804,7 +9807,7 @@
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
-		(in_bom no)
+		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp yes)
@@ -9832,7 +9835,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Pierrelib:PinHeader_1x03_P2.54mm_Vertical"
+		(property "Footprint" ""
 			(at 200.66 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -9973,6 +9976,17 @@
 			)
 		)
 		(property "JLC Part" "C2837587"
+			(at 275.59 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part" "C2837587"
 			(at 275.59 73.66 0)
 			(hide yes)
 			(show_name no)
@@ -10145,6 +10159,7 @@
 		)
 		(property "MPN" "150060YS75000"
 			(at 260.6675 109.22 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10164,7 +10179,7 @@
 				)
 			)
 		)
-		(property "JLC Part" "C6784997"
+		(property "JLCPCB Part" "C6784997"
 			(at 259.08 114.3 0)
 			(hide yes)
 			(show_name no)
@@ -10223,7 +10238,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" ""
 			(at 164.7952 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -10341,6 +10356,7 @@
 		)
 		(property "MPN" "ESD5Z3.3T5G"
 			(at 261.62 41.9099 90)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10361,7 +10377,7 @@
 				)
 			)
 		)
-		(property "JLC Part" "C22440024"
+		(property "JLCPCB Part" "C22440024"
 			(at 259.08 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -10499,7 +10515,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" ""
 			(at 273.05 112.522 90)
 			(hide yes)
 			(show_name no)
@@ -10580,7 +10596,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" ""
 			(at 177.4952 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -10741,7 +10757,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" ""
 			(at 251.7648 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -10821,7 +10837,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" ""
 			(at 273.05 102.362 90)
 			(hide yes)
 			(show_name no)
@@ -10978,7 +10994,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" ""
 			(at 38.1 54.102 90)
 			(hide yes)
 			(show_name no)
@@ -11138,7 +11154,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" ""
 			(at 254 35.052 90)
 			(hide yes)
 			(show_name no)
@@ -11379,7 +11395,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" ""
 			(at 228.9048 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -11593,9 +11609,8 @@
 				)
 			)
 		)
-		(property "JLC Part" "C2040"
+		(property "JLCPCB Part" "C2040"
 			(at 144.78 85.09 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12009,6 +12024,7 @@
 		)
 		(property "MPN" "ABM8-272-T3"
 			(at 83.82 97.79 90)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -12029,7 +12045,7 @@
 				)
 			)
 		)
-		(property "JLC Part" "C20625731"
+		(property "JLCPCB Part" "C20625731"
 			(at 109.22 97.79 0)
 			(hide yes)
 			(show_name no)
@@ -12148,7 +12164,7 @@
 				)
 			)
 		)
-		(property "JLC Part" "C18078070"
+		(property "JLCPCB Part" "C18078070"
 			(at 74.93 44.45 0)
 			(hide yes)
 			(show_name no)
@@ -12213,7 +12229,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" ""
 			(at 158.4452 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -12293,7 +12309,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" ""
 			(at 106.68 91.7448 0)
 			(hide yes)
 			(show_name no)
@@ -12374,7 +12390,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" ""
 			(at 171.1452 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -12695,7 +12711,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" ""
 			(at 248.412 142.24 90)
 			(hide yes)
 			(show_name no)
@@ -12991,7 +13007,7 @@
 				)
 			)
 		)
-		(property "JLC Part" "C18078070"
+		(property "JLCPCB Part" "C18078070"
 			(at 74.93 35.56 0)
 			(hide yes)
 			(show_name no)
@@ -13056,7 +13072,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" ""
 			(at 209.2452 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -13138,7 +13154,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" ""
 			(at 248.412 134.62 90)
 			(hide yes)
 			(show_name no)
@@ -13354,7 +13370,7 @@
 				)
 			)
 		)
-		(property "JLC Part" "C343989"
+		(property "JLCPCB Part" "C343989"
 			(at 269.24 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -13489,7 +13505,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" ""
 			(at 114.3 104.648 90)
 			(hide yes)
 			(show_name no)
@@ -13570,7 +13586,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" ""
 			(at 196.5452 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -13730,7 +13746,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" ""
 			(at 117.1448 27.94 0)
 			(hide yes)
 			(show_name no)
@@ -13944,7 +13960,7 @@
 				)
 			)
 		)
-		(property "JLC Part" "C97521 "
+		(property "JLCPCB Part" "C97521 "
 			(at 33.02 72.39 0)
 			(hide yes)
 			(show_name no)

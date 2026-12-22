@@ -73,15 +73,22 @@ renamed from `CAD_files/` and `ECAD_files/`; use `git log --follow <file>` to
 see a file's history across the renames.
 
 `electronics/` now matches `03_ECAD_files` at commit
-`3732b3de06b0492acb5cdbed768535dbfaff7d20` of that project (4 December 2026).
-Compared with release `biorxiv-v1`, this changes `BB_RPI_shield_V1` only: the
-RTC `I2C_SCL` line moved from GPIO9 to GPIO11 of the RP2040 and the user button
-from GPIO11 to GPIO9, with the board layout, Gerber `.zip` and IPC netlist
-regenerated. This revision of the shield has not been manufactured or tested
-yet (status on 17 December 2026), and its schematic PDF still shows the
-previous pin assignment; see
-[`electronics/README.md`](./electronics/README.md) for the pin table.
-`mechanical/` is unchanged since release `biorxiv-v1`.
+`ded4b8e3122fdc50eab23d60d66f0f1b48ab5376` of that project (18 December 2026),
+confirmed by the ICM fab lab on 21 December 2026 as the revision to manufacture
+for all eight boards. Compared with release `biorxiv-v1`, this includes the
+4 December 2026 `BB_RPI_shield_V1` pin reassignment (RTC `I2C_SCL` moved from
+GPIO9 to GPIO11 and user button from GPIO11 to GPIO9) and the 17–18 December
+2026 JLCPCB manufacturing corrections across six boards (LCSC part numbers
+populated, `BB_feeder_main_V1` terminal block `J501` updated, `BB_lighting_V1`
+bottom DB9 connectors `J401`/`J402` added to BOM/placements, `BB_RPI_shield_V1`
+light pipe `LG401` removed from BOM/placements to be ordered and fitted
+separately, and production archives regenerated). Boards from this revision
+have not been manufactured or tested yet (status on 22 December 2026), and the
+`BB_RPI_shield_V1` schematic PDF still shows the previous pin assignment; see
+[`electronics/README.md`](./electronics/README.md) for the pin table and
+confirmed JLCPCB fabrication/assembly settings.
+`mechanical/` is unchanged since release `biorxiv-v1` (a final mechanical pass
+is pending).
 
 ## Licence
 

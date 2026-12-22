@@ -3,7 +3,7 @@
 	(generator "pcbnew")
 	(generator_version "10.0")
 	(general
-		(thickness 2)
+		(thickness 1.6)
 		(legacy_teardrops no)
 	)
 	(paper "A4")
@@ -99,513 +99,6 @@
 			(layer "B.SilkS"
 				(type "Bottom Silk Screen")
 			)
-			(layer "F.SilkS"
-				(type "Top Silk Screen")
-			)
-			(layer "F.Paste"
-				(type "Top Solder Paste")
-			)
-			(layer "F.Mask"
-				(type "Top Solder Mask")
-				(thickness 0.01)
-			)
-			(layer "F.Cu"
-				(type "copper")
-				(thickness 0.035)
-			)
-			(layer "dielectric 4"
-				(type "prepreg")
-				(thickness 0.1)
-				(material "FR4")
-				(epsilon_r 4.5)
-				(loss_tangent 0.02)
-			)
-			(layer "In1.Cu"
-				(type "copper")
-				(thickness 0.035)
-			)
-			(layer "dielectric 5"
-				(type "core")
-				(thickness 1.64)
-				(material "FR4")
-				(epsilon_r 4.5)
-				(loss_tangent 0.02)
-			)
-			(layer "In2.Cu"
-				(type "copper")
-				(thickness 0.035)
-			)
-			(layer "dielectric 6"
-				(type "prepreg")
-				(thickness 0.1)
-				(material "FR4")
-				(epsilon_r 4.5)
-				(loss_tangent 0.02)
-			)
-			(layer "B.Cu"
-				(type "copper")
-				(thickness 0.035)
-			)
-			(layer "B.Mask"
-				(type "Bottom Solder Mask")
-				(thickness 0.01)
-			)
-			(layer "B.Paste"
-				(type "Bottom Solder Paste")
-			)
-			(layer "B.SilkS"
-				(type "Bottom Silk Screen")
-			)
-			(layer "F.SilkS"
-				(type "Top Silk Screen")
-			)
-			(layer "F.Paste"
-				(type "Top Solder Paste")
-			)
-			(layer "F.Mask"
-				(type "Top Solder Mask")
-				(thickness 0.01)
-			)
-			(layer "F.Cu"
-				(type "copper")
-				(thickness 0.035)
-			)
-			(layer "dielectric 7"
-				(type "prepreg")
-				(thickness 0.1)
-				(material "FR4")
-				(epsilon_r 4.5)
-				(loss_tangent 0.02)
-			)
-			(layer "In1.Cu"
-				(type "copper")
-				(thickness 0.035)
-			)
-			(layer "dielectric 8"
-				(type "core")
-				(thickness 1.64)
-				(material "FR4")
-				(epsilon_r 4.5)
-				(loss_tangent 0.02)
-			)
-			(layer "In2.Cu"
-				(type "copper")
-				(thickness 0.035)
-			)
-			(layer "dielectric 9"
-				(type "prepreg")
-				(thickness 0.1)
-				(material "FR4")
-				(epsilon_r 4.5)
-				(loss_tangent 0.02)
-			)
-			(layer "B.Cu"
-				(type "copper")
-				(thickness 0.035)
-			)
-			(layer "B.Mask"
-				(type "Bottom Solder Mask")
-				(thickness 0.01)
-			)
-			(layer "B.Paste"
-				(type "Bottom Solder Paste")
-			)
-			(layer "B.SilkS"
-				(type "Bottom Silk Screen")
-			)
-			(layer "F.SilkS"
-				(type "Top Silk Screen")
-			)
-			(layer "F.Paste"
-				(type "Top Solder Paste")
-			)
-			(layer "F.Mask"
-				(type "Top Solder Mask")
-				(thickness 0.01)
-			)
-			(layer "F.Cu"
-				(type "copper")
-				(thickness 0.035)
-			)
-			(layer "dielectric 10"
-				(type "prepreg")
-				(thickness 0.1)
-				(material "FR4")
-				(epsilon_r 4.5)
-				(loss_tangent 0.02)
-			)
-			(layer "In1.Cu"
-				(type "copper")
-				(thickness 0.035)
-			)
-			(layer "dielectric 11"
-				(type "core")
-				(thickness 1.64)
-				(material "FR4")
-				(epsilon_r 4.5)
-				(loss_tangent 0.02)
-			)
-			(layer "In2.Cu"
-				(type "copper")
-				(thickness 0.035)
-			)
-			(layer "dielectric 12"
-				(type "prepreg")
-				(thickness 0.1)
-				(material "FR4")
-				(epsilon_r 4.5)
-				(loss_tangent 0.02)
-			)
-			(layer "B.Cu"
-				(type "copper")
-				(thickness 0.035)
-			)
-			(layer "B.Mask"
-				(type "Bottom Solder Mask")
-				(thickness 0.01)
-			)
-			(layer "B.Paste"
-				(type "Bottom Solder Paste")
-			)
-			(layer "B.SilkS"
-				(type "Bottom Silk Screen")
-			)
-			(layer "F.SilkS"
-				(type "Top Silk Screen")
-			)
-			(layer "F.Paste"
-				(type "Top Solder Paste")
-			)
-			(layer "F.Mask"
-				(type "Top Solder Mask")
-				(thickness 0.01)
-			)
-			(layer "F.Cu"
-				(type "copper")
-				(thickness 0.035)
-			)
-			(layer "dielectric 13"
-				(type "prepreg")
-				(thickness 0.1)
-				(material "FR4")
-				(epsilon_r 4.5)
-				(loss_tangent 0.02)
-			)
-			(layer "In1.Cu"
-				(type "copper")
-				(thickness 0.035)
-			)
-			(layer "dielectric 14"
-				(type "core")
-				(thickness 1.64)
-				(material "FR4")
-				(epsilon_r 4.5)
-				(loss_tangent 0.02)
-			)
-			(layer "In2.Cu"
-				(type "copper")
-				(thickness 0.035)
-			)
-			(layer "dielectric 15"
-				(type "prepreg")
-				(thickness 0.1)
-				(material "FR4")
-				(epsilon_r 4.5)
-				(loss_tangent 0.02)
-			)
-			(layer "B.Cu"
-				(type "copper")
-				(thickness 0.035)
-			)
-			(layer "B.Mask"
-				(type "Bottom Solder Mask")
-				(thickness 0.01)
-			)
-			(layer "B.Paste"
-				(type "Bottom Solder Paste")
-			)
-			(layer "B.SilkS"
-				(type "Bottom Silk Screen")
-			)
-			(layer "F.SilkS"
-				(type "Top Silk Screen")
-			)
-			(layer "F.Paste"
-				(type "Top Solder Paste")
-			)
-			(layer "F.Mask"
-				(type "Top Solder Mask")
-				(thickness 0.01)
-			)
-			(layer "F.Cu"
-				(type "copper")
-				(thickness 0.035)
-			)
-			(layer "dielectric 16"
-				(type "prepreg")
-				(thickness 0.1)
-				(material "FR4")
-				(epsilon_r 4.5)
-				(loss_tangent 0.02)
-			)
-			(layer "In1.Cu"
-				(type "copper")
-				(thickness 0.035)
-			)
-			(layer "dielectric 17"
-				(type "core")
-				(thickness 1.64)
-				(material "FR4")
-				(epsilon_r 4.5)
-				(loss_tangent 0.02)
-			)
-			(layer "In2.Cu"
-				(type "copper")
-				(thickness 0.035)
-			)
-			(layer "dielectric 18"
-				(type "prepreg")
-				(thickness 0.1)
-				(material "FR4")
-				(epsilon_r 4.5)
-				(loss_tangent 0.02)
-			)
-			(layer "B.Cu"
-				(type "copper")
-				(thickness 0.035)
-			)
-			(layer "B.Mask"
-				(type "Bottom Solder Mask")
-				(thickness 0.01)
-			)
-			(layer "B.Paste"
-				(type "Bottom Solder Paste")
-			)
-			(layer "B.SilkS"
-				(type "Bottom Silk Screen")
-			)
-			(layer "F.SilkS"
-				(type "Top Silk Screen")
-			)
-			(layer "F.Paste"
-				(type "Top Solder Paste")
-			)
-			(layer "F.Mask"
-				(type "Top Solder Mask")
-				(thickness 0.01)
-			)
-			(layer "F.Cu"
-				(type "copper")
-				(thickness 0.035)
-			)
-			(layer "dielectric 19"
-				(type "prepreg")
-				(thickness 0.1)
-				(material "FR4")
-				(epsilon_r 4.5)
-				(loss_tangent 0.02)
-			)
-			(layer "In1.Cu"
-				(type "copper")
-				(thickness 0.035)
-			)
-			(layer "dielectric 20"
-				(type "core")
-				(thickness 1.64)
-				(material "FR4")
-				(epsilon_r 4.5)
-				(loss_tangent 0.02)
-			)
-			(layer "In2.Cu"
-				(type "copper")
-				(thickness 0.035)
-			)
-			(layer "dielectric 21"
-				(type "prepreg")
-				(thickness 0.1)
-				(material "FR4")
-				(epsilon_r 4.5)
-				(loss_tangent 0.02)
-			)
-			(layer "B.Cu"
-				(type "copper")
-				(thickness 0.035)
-			)
-			(layer "B.Mask"
-				(type "Bottom Solder Mask")
-				(thickness 0.01)
-			)
-			(layer "B.Paste"
-				(type "Bottom Solder Paste")
-			)
-			(layer "B.SilkS"
-				(type "Bottom Silk Screen")
-			)
-			(layer "F.SilkS"
-				(type "Top Silk Screen")
-			)
-			(layer "F.Paste"
-				(type "Top Solder Paste")
-			)
-			(layer "F.Mask"
-				(type "Top Solder Mask")
-				(thickness 0.01)
-			)
-			(layer "F.Cu"
-				(type "copper")
-				(thickness 0.035)
-			)
-			(layer "dielectric 22"
-				(type "prepreg")
-				(thickness 0.1)
-				(material "FR4")
-				(epsilon_r 4.5)
-				(loss_tangent 0.02)
-			)
-			(layer "In1.Cu"
-				(type "copper")
-				(thickness 0.035)
-			)
-			(layer "dielectric 23"
-				(type "core")
-				(thickness 1.64)
-				(material "FR4")
-				(epsilon_r 4.5)
-				(loss_tangent 0.02)
-			)
-			(layer "In2.Cu"
-				(type "copper")
-				(thickness 0.035)
-			)
-			(layer "dielectric 24"
-				(type "prepreg")
-				(thickness 0.1)
-				(material "FR4")
-				(epsilon_r 4.5)
-				(loss_tangent 0.02)
-			)
-			(layer "B.Cu"
-				(type "copper")
-				(thickness 0.035)
-			)
-			(layer "B.Mask"
-				(type "Bottom Solder Mask")
-				(thickness 0.01)
-			)
-			(layer "B.Paste"
-				(type "Bottom Solder Paste")
-			)
-			(layer "B.SilkS"
-				(type "Bottom Silk Screen")
-			)
-			(layer "F.SilkS"
-				(type "Top Silk Screen")
-			)
-			(layer "F.Paste"
-				(type "Top Solder Paste")
-			)
-			(layer "F.Mask"
-				(type "Top Solder Mask")
-				(thickness 0.01)
-			)
-			(layer "F.Cu"
-				(type "copper")
-				(thickness 0.035)
-			)
-			(layer "dielectric 25"
-				(type "prepreg")
-				(thickness 0.1)
-				(material "FR4")
-				(epsilon_r 4.5)
-				(loss_tangent 0.02)
-			)
-			(layer "In1.Cu"
-				(type "copper")
-				(thickness 0.035)
-			)
-			(layer "dielectric 26"
-				(type "core")
-				(thickness 1.64)
-				(material "FR4")
-				(epsilon_r 4.5)
-				(loss_tangent 0.02)
-			)
-			(layer "In2.Cu"
-				(type "copper")
-				(thickness 0.035)
-			)
-			(layer "dielectric 27"
-				(type "prepreg")
-				(thickness 0.1)
-				(material "FR4")
-				(epsilon_r 4.5)
-				(loss_tangent 0.02)
-			)
-			(layer "B.Cu"
-				(type "copper")
-				(thickness 0.035)
-			)
-			(layer "B.Mask"
-				(type "Bottom Solder Mask")
-				(thickness 0.01)
-			)
-			(layer "B.Paste"
-				(type "Bottom Solder Paste")
-			)
-			(layer "B.SilkS"
-				(type "Bottom Silk Screen")
-			)
-			(layer "F.SilkS"
-				(type "Top Silk Screen")
-			)
-			(layer "F.Paste"
-				(type "Top Solder Paste")
-			)
-			(layer "F.Mask"
-				(type "Top Solder Mask")
-				(thickness 0.01)
-			)
-			(layer "F.Cu"
-				(type "copper")
-				(thickness 0.035)
-			)
-			(layer "dielectric 28"
-				(type "prepreg")
-				(thickness 0.1)
-				(material "FR4")
-				(epsilon_r 4.5)
-				(loss_tangent 0.02)
-			)
-			(layer "In1.Cu"
-				(type "copper")
-				(thickness 0.035)
-			)
-			(layer "dielectric 29"
-				(type "core")
-				(thickness 1.64)
-				(material "FR4")
-				(epsilon_r 4.5)
-				(loss_tangent 0.02)
-			)
-			(layer "In2.Cu"
-				(type "copper")
-				(thickness 0.035)
-			)
-			(layer "dielectric 30"
-				(type "prepreg")
-				(thickness 0.1)
-				(material "FR4")
-				(epsilon_r 4.5)
-				(loss_tangent 0.02)
-			)
-			(layer "B.Cu"
-				(type "copper")
-				(thickness 0.035)
-			)
-			(layer "B.Mask"
-				(type "Bottom Solder Mask")
-				(thickness 0.01)
-			)
 			(copper_finish "HAL lead-free")
 			(dielectric_constraints no)
 		)
@@ -625,6 +118,7 @@
 		)
 		(capping no)
 		(filling no)
+		(zone_defaults)
 		(pcbplotparams
 			(layerselection 0x00000000_00000000_55555555_5755f5ff)
 			(plot_on_all_layers_selection 0x00000000_00000000_00000000_00000000)
@@ -749,6 +243,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "044ba030-4c92-430b-b797-1bf97cb1e47f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLC Part" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "61dc3ca6-b862-458c-ac92-488d635d2e5e")
 			(effects
 				(font
 					(size 1 1)
@@ -1037,6 +544,19 @@
 				)
 			)
 		)
+		(property "JLC Part" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "82543d4e-9c6e-41c7-970e-efb20a5959b2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/0c25d7e3-b744-4412-990f-345f3981c38f/ab286c0b-dfc2-4939-9bc3-ae8e05ecdf5b")
 		(sheetname "/MCU/")
@@ -1188,6 +708,19 @@
 				)
 			)
 		)
+		(property "JLC Part" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7d1c2384-45c5-441a-9047-55e772cdf31c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/1a20bc19-766e-4a02-986c-7763d848b210/d7330431-4bb4-4c29-8a5f-3b608ab9219d")
 		(sheetname "/CAN bus/")
@@ -1333,6 +866,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLC Part" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "58d55c3a-57e5-4dee-81e2-3289e7e98271")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -1520,6 +1066,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "41a20889-38e7-4c18-84c9-4a2657554858")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLC Part" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "925a1e87-407b-4236-9059-f2e1bf4303b6")
 			(effects
 				(font
 					(size 1 1)
@@ -1806,6 +1365,19 @@
 				)
 			)
 		)
+		(property "JLC Part" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c7abda13-044f-466b-80a3-9b73e0c2fbfc")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/574d7c4e-987b-417c-b54c-1d29058c11e6/7f62d6a8-4419-4b23-bf5f-eb775b69df0a")
 		(sheetname "/RTC/")
@@ -1957,6 +1529,19 @@
 				)
 			)
 		)
+		(property "JLC Part" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "89f98457-d4d5-4e49-a61e-e69542c88df8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/0c25d7e3-b744-4412-990f-345f3981c38f/a7207f34-7327-4174-b18b-bc9575f5257f")
 		(sheetname "/MCU/")
@@ -2104,6 +1689,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLC Part" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "aad7566f-8a90-4faa-8df1-36b81ac8e50f")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -2289,6 +1887,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "dfd778b4-7f9a-479d-9334-6d7ab462da50")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLC Part" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1e7ad437-a1be-494a-9119-3db40b375488")
 			(effects
 				(font
 					(size 1 1)
@@ -2487,6 +2098,19 @@
 				)
 			)
 		)
+		(property "JLC Part" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "13a9e28a-c9fb-4c4c-b7f9-4cad0638e05c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/a098c346-412f-476b-bc17-1c4c6beb6056/8e2eecc5-178c-45e0-bc35-b2328bf3d9e0")
 		(sheetname "/Power/")
@@ -2632,6 +2256,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLC Part" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "380848e9-023d-4ec1-b636-f55519fbfb30")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -2821,6 +2458,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "bf5abbe2-87a3-4dec-89a7-4ea8d524937c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLC Part" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5d04651f-51af-4ca9-89ef-d641dda8b095")
 			(effects
 				(font
 					(size 1 1)
@@ -3242,6 +2892,19 @@
 				)
 			)
 		)
+		(property "JLC Part" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "58ab8e08-9965-4f54-a3ac-bcd1132b2f07")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "*SC?70*")
 		(path "/0c25d7e3-b744-4412-990f-345f3981c38f/a4018c0e-3edc-4e9a-ace6-12bca8943fdd")
 		(sheetname "/MCU/")
@@ -3595,6 +3258,19 @@
 				)
 			)
 		)
+		(property "JLC Part" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d1db3e76-9468-44be-8653-dceb1e2930d5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/a098c346-412f-476b-bc17-1c4c6beb6056/930eb9d0-3f88-41d0-91b4-ad6a4a3c5b4b")
 		(sheetname "/Power/")
@@ -3778,6 +3454,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "803e1e9a-0cd5-457a-b205-306f973f7a35")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLC Part" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2d2dc124-7cb7-41f7-ae4f-a45749d33607")
 			(effects
 				(font
 					(size 1 1)
@@ -4132,6 +3821,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLC Part" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "66cc1c18-30f1-4eed-9bb1-c562b420a443")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -4740,6 +4442,19 @@
 				)
 			)
 		)
+		(property "JLC Part" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6e1c266f-1e37-42ba-8886-5376f8fa0c0a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/a098c346-412f-476b-bc17-1c4c6beb6056/c8d27a40-0d7b-4f39-8ef3-d9b9cc38dbf9")
 		(sheetname "/Power/")
@@ -4890,6 +4605,19 @@
 				)
 			)
 		)
+		(property "JLC Part" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3b4a789b-f7ba-44e7-a1b7-7994c2e645a5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "Pin* Test*")
 		(path "/1a20bc19-766e-4a02-986c-7763d848b210/2243ca0a-d5e4-40f3-9e88-88834170ae4d")
 		(sheetname "/CAN bus/")
@@ -5013,6 +4741,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLC Part" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d61cd6ea-01fc-457a-b22c-eb1dc04e27e9")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -5187,6 +4928,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "b4fb4210-8b9c-42a0-8f44-331f2009bdb0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part" "C233383"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "928ef94e-267e-48d3-914d-5bf41fe2d758")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLC Part" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1b3d6e1d-5dbb-4af9-8b72-e7d18c71e93f")
 			(effects
 				(font
 					(size 1 1)
@@ -5514,6 +5281,19 @@
 				)
 			)
 		)
+		(property "JLC Part" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6b0aa644-be3d-4440-9dd7-3b26bc43a01f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "D?SOD?523*")
 		(path "/0c25d7e3-b744-4412-990f-345f3981c38f/e930288a-92f7-48f7-8349-b30d9b4fd4b3")
 		(sheetname "/MCU/")
@@ -5834,6 +5614,19 @@
 				)
 			)
 		)
+		(property "JLC Part" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c6d9bb40-67f3-448a-ad51-2615833cb176")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/0c25d7e3-b744-4412-990f-345f3981c38f/6f9ddaf2-d727-4f8a-901f-24c911f12814")
 		(sheetname "/MCU/")
@@ -6073,6 +5866,19 @@
 				)
 			)
 		)
+		(property "JLC Part" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b4c99755-a632-4798-b169-78e5b005c76b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/a098c346-412f-476b-bc17-1c4c6beb6056/1d8a8322-d277-4a6e-abaa-041467b79152")
 		(sheetname "/Power/")
@@ -6275,6 +6081,19 @@
 				)
 			)
 		)
+		(property "JLC Part" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "229b075c-76c3-498e-b66c-b4041f624d5a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/a098c346-412f-476b-bc17-1c4c6beb6056/3dbaab4c-e920-4983-b11e-98b57eb7761b")
 		(sheetname "/Power/")
@@ -6426,6 +6245,19 @@
 				)
 			)
 		)
+		(property "JLC Part" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "10bb187b-046f-4f03-8920-df7e4d515562")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/a098c346-412f-476b-bc17-1c4c6beb6056/c9f4716b-0abf-4bd2-9ddd-ab4fc5e7225e")
 		(sheetname "/Power/")
@@ -6571,6 +6403,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLC Part" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9728a2f1-05d3-49d7-9650-6b5429bb5036")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -6726,6 +6571,19 @@
 				)
 			)
 		)
+		(property "JLC Part" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bba1ebd3-30bc-47cd-9a61-87de494d306c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/a098c346-412f-476b-bc17-1c4c6beb6056/cfcd36f5-f622-4cbe-895c-3f9fe67e275c")
 		(sheetname "/Power/")
@@ -6873,6 +6731,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLC Part" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f21aa641-d679-4883-bf47-7a08be845b66")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -7060,6 +6931,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "d409a030-8449-46f2-8d94-69bf03120d2b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLC Part" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "96d6d197-36e8-4335-9034-5dd1ec392a03")
 			(effects
 				(font
 					(size 1 1)
@@ -7442,6 +7326,19 @@
 				)
 			)
 		)
+		(property "JLC Part" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f9baf7d8-fabd-4f0d-9ab8-faec6678eb05")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/0c25d7e3-b744-4412-990f-345f3981c38f/e2deddc7-e84e-4b61-bc15-7766fe074237")
 		(sheetname "/MCU/")
@@ -7625,6 +7522,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "8fd25a31-d4b7-4fa9-8e7c-6ee3d09f9cdf")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLC Part" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8e4d6348-c191-4d2d-bcf4-49383ae73968")
 			(effects
 				(font
 					(size 1 1)
@@ -8209,6 +8119,19 @@
 				)
 			)
 		)
+		(property "JLC Part" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bdcde765-5fb2-4c17-babc-2b85c2b97bf0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/0c25d7e3-b744-4412-990f-345f3981c38f/744270fb-92f9-4e11-b3f4-d1779227f39d")
 		(sheetname "/MCU/")
@@ -8359,6 +8282,19 @@
 				)
 			)
 		)
+		(property "JLC Part" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c035309c-5719-493e-b3d1-eefee83f2b86")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "Pin* Test*")
 		(path "/1a20bc19-766e-4a02-986c-7763d848b210/1cfbbcb7-7218-4929-9525-f9077be50d44")
 		(sheetname "/CAN bus/")
@@ -8482,6 +8418,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLC Part" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b5fc76a8-b810-4c61-8817-b4416233d649")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -8633,6 +8582,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLC Part" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7e8f9101-5c88-4d02-87a6-807a7b3cd26b")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -8807,6 +8769,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "32d426e2-7c0d-4cfa-bca7-c3998af553ef")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLC Part" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6ac37cf5-f91a-4f2d-9494-a4ff69d74af1")
 			(effects
 				(font
 					(size 1 1)
@@ -9134,6 +9109,19 @@
 				)
 			)
 		)
+		(property "JLC Part" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d13ee018-773b-4e9a-8376-c09bf7009fad")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/a098c346-412f-476b-bc17-1c4c6beb6056/cadc007e-7763-4bed-b209-10294c6f13da")
 		(sheetname "/Power/")
@@ -9317,6 +9305,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "005d9bb9-8714-49ca-84e8-f343bb46f8e0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLC Part" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ebe1c2d4-c033-4675-9600-09a2dd3967ee")
 			(effects
 				(font
 					(size 1 1)
@@ -9644,6 +9645,19 @@
 				)
 			)
 		)
+		(property "JLC Part" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3fe18563-004c-49c9-ada8-0047364cbe4e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "D?SOD?523*")
 		(path "/0c25d7e3-b744-4412-990f-345f3981c38f/cd8a090b-3018-434d-b7c4-7083661772d7")
 		(sheetname "/MCU/")
@@ -9925,6 +9939,19 @@
 				)
 			)
 		)
+		(property "JLC Part" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c54229dd-6971-46c8-844a-57ee98ad7c27")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/a098c346-412f-476b-bc17-1c4c6beb6056/f6064546-471d-488e-9be8-5a06895477a2")
 		(sheetname "/Power/")
@@ -10071,6 +10098,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLC Part" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "158b6fca-4090-43ac-b814-62baa42914a0")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -10234,6 +10274,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "9e27f274-7c8e-4d05-8d1a-3c4a2b54dd2b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLC Part" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0bf0480e-9789-4084-a2a3-875202b32823")
 			(effects
 				(font
 					(size 1 1)
@@ -10559,6 +10612,19 @@
 				)
 			)
 		)
+		(property "JLC Part" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3ba59cce-afd7-47a0-b2c3-42b7450a6c57")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/0c25d7e3-b744-4412-990f-345f3981c38f/4acac346-f296-433f-bc2e-fa9d6c3478ba")
 		(sheetname "/MCU/")
 		(sheetfile "mcu.kicad_sch")
@@ -10779,6 +10845,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "93341fe7-4d3a-4a5d-9aa7-11bcb0f2601b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLC Part" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8e4971d2-48b0-4358-a988-48833bf8e910")
 			(effects
 				(font
 					(size 1 1)
@@ -11100,6 +11179,19 @@
 				)
 			)
 		)
+		(property "JLC Part" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c270cb56-206d-4064-9ad7-8e4464917cd8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/0c25d7e3-b744-4412-990f-345f3981c38f/3c1fd774-9736-4e78-921e-2ef4cd8e52ea")
 		(sheetname "/MCU/")
 		(sheetfile "mcu.kicad_sch")
@@ -11286,6 +11378,19 @@
 				)
 			)
 		)
+		(property "JLC Part" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1ec854b3-e976-46d7-a6f3-f42b1cf290e6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/1a20bc19-766e-4a02-986c-7763d848b210/c17cdcbc-dfba-41be-aea5-6888dd71931a")
 		(sheetname "/CAN bus/")
@@ -11433,6 +11538,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLC Part" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "675b160f-32ac-42e3-91b1-38fbadfc1a39")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -11620,6 +11738,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "d2c2e2fd-170c-40de-b72d-f1f3822ec4b3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLC Part" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b656b6bb-4649-4f9f-aa1b-70fc2c1d8da2")
 			(effects
 				(font
 					(size 1 1)
@@ -12664,6 +12795,19 @@
 				)
 			)
 		)
+		(property "JLC Part" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "50761f24-0006-4271-8260-e6756f1ae3ef")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "*SC?70*")
 		(path "/a098c346-412f-476b-bc17-1c4c6beb6056/d6f042c0-efe3-4d1b-a987-f2bca5922f88")
 		(sheetname "/Power/")
@@ -13019,6 +13163,19 @@
 				)
 			)
 		)
+		(property "JLC Part" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "502bad50-645d-4603-a50d-4380e3da5f2d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "Pin* Test*")
 		(path "/a098c346-412f-476b-bc17-1c4c6beb6056/948d23b5-adbc-4cc1-a6be-c229074d2fdd")
 		(sheetname "/Power/")
@@ -13129,6 +13286,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLC Part" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2c65d173-c65c-477c-a054-a3c4e0e841f1")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -13284,6 +13454,19 @@
 				)
 			)
 		)
+		(property "JLC Part" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "64d3ff66-25f2-4d37-b8a8-41655201490f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/0c25d7e3-b744-4412-990f-345f3981c38f/848f9180-51eb-41b6-bce5-0ad978dd34f9")
 		(sheetname "/MCU/")
@@ -13434,6 +13617,19 @@
 				)
 			)
 		)
+		(property "JLC Part" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "fdc4599b-1541-4410-9fe1-67c4bd8613cd")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "Pin* Test*")
 		(path "/1a20bc19-766e-4a02-986c-7763d848b210/a413c0ad-f298-4744-9fd3-e9fe5ecc01ac")
 		(sheetname "/CAN bus/")
@@ -13580,6 +13776,32 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "19481f26-7da2-4990-abee-6607a234519d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part" "C233383"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7e607841-4113-4496-b24f-5afcbbaf691c")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLC Part" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "afaf0ec0-ba2f-4c39-9d0b-398bbc7fb1cc")
 			(effects
 				(font
 					(size 1 1)
@@ -13900,6 +14122,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "7233dcf7-b8a5-45d4-b9fa-4d6aac9fa8b0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLC Part" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3e14b717-6fe9-4be1-97ed-147d0d7a23bb")
 			(effects
 				(font
 					(size 1 1)
@@ -14270,6 +14505,19 @@
 				)
 			)
 		)
+		(property "JLC Part" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "954a9ccc-46c5-46da-8d68-0c6ee4dcf766")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(path "/0c25d7e3-b744-4412-990f-345f3981c38f/c3b53c86-4bc1-48e2-946a-2591a0662323")
 		(sheetname "/MCU/")
 		(sheetfile "mcu.kicad_sch")
@@ -14456,6 +14704,19 @@
 				)
 			)
 		)
+		(property "JLC Part" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8e73bf12-a79a-4057-ac4d-40b81259f105")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/197300d9-f789-41fe-8a7f-2e45720eea71/b39566ec-3494-4ed8-bab7-ce84e809c6b9")
 		(sheetname "/SD memory/")
@@ -14603,6 +14864,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLC Part" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a834c38d-fa0f-430a-b99e-782631067c3f")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -14790,6 +15064,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "5e7fb664-9ecb-4978-9d01-1516ed7218e6")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLC Part" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5f6172b4-fe7f-420b-a851-3c59751f332a")
 			(effects
 				(font
 					(size 1 1)
@@ -15152,6 +15439,19 @@
 				)
 			)
 		)
+		(property "JLC Part" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f1c5d501-6b9b-4d5d-b93a-c5fc9a7ed6a4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "MountingHole*")
 		(path "/aa28df12-0c4a-43d6-99a2-137f5738a6dc")
 		(sheetname "/")
@@ -15307,6 +15607,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "8ea8a86a-7c30-4916-a66e-2a9269d91898")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLC Part" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4e962c4a-f1b5-4602-a5bd-980e74c480ea")
 			(effects
 				(font
 					(size 1 1)
@@ -15798,6 +16111,19 @@
 				)
 			)
 		)
+		(property "JLC Part" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "21714ac3-d52d-43f1-98fc-c7ce513ee5c9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "D?SOD?523*")
 		(path "/a098c346-412f-476b-bc17-1c4c6beb6056/09b6755b-dfb1-4a8a-a767-a3babcca90d7")
 		(sheetname "/Power/")
@@ -16077,6 +16403,19 @@
 				)
 			)
 		)
+		(property "JLC Part" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f07a7260-d273-47f2-8535-536243ed4af4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/1a20bc19-766e-4a02-986c-7763d848b210/a7b6e9c0-4577-4342-95ed-ee98096dd588")
 		(sheetname "/CAN bus/")
@@ -16222,6 +16561,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLC Part" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "bda44b39-cc17-4d14-8252-2e9952300060")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -16407,6 +16759,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "64388ade-2a8d-466c-a322-6dfa94b32407")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLC Part" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "38c38b8c-34fd-49b3-a062-7ee5ff98c06a")
 			(effects
 				(font
 					(size 1 1)
@@ -16869,6 +17234,19 @@
 				)
 			)
 		)
+		(property "JLC Part" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c087a942-3b86-456c-a8e3-4c10e21d6143")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "TO-???* *_Diode_* *SingleDiode* D_*")
 		(path "/197300d9-f789-41fe-8a7f-2e45720eea71/267702e8-f552-41a8-b776-d447f4ac7ad1")
 		(sheetname "/SD memory/")
@@ -17150,6 +17528,19 @@
 				)
 			)
 		)
+		(property "JLC Part" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "23898450-7d2b-4f2e-9a1d-c5d5691bf81a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "MountingHole*")
 		(path "/442b5de7-bee0-4f61-a65a-e5b49a4d628d")
 		(sheetname "/")
@@ -17271,6 +17662,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLC Part" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9fb2ad1b-04b0-4bd6-adaa-9532e48b6fe1")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -17420,6 +17824,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLC Part" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3cbb57d4-65af-4e61-abd3-0ad9e03bb3e6")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -17575,6 +17992,19 @@
 				)
 			)
 		)
+		(property "JLC Part" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "08a4dce5-16d2-4974-9553-d91808ee4b2e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "Pin* Test*")
 		(path "/a098c346-412f-476b-bc17-1c4c6beb6056/43697267-adb9-4f4d-8800-93b1ab44da85")
 		(sheetname "/Power/")
@@ -17685,6 +18115,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLC Part" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "24150e5b-2766-430c-992d-f8178db3f630")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -17836,6 +18279,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLC Part" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "392b7c7f-a109-4e7c-975f-8ccdc37673a2")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -18023,6 +18479,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "62daddf7-001f-449e-b357-3a814ecfe7bb")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLC Part" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e0c7f7ca-651a-44ab-9a3f-97940f5204f5")
 			(effects
 				(font
 					(size 1 1)
@@ -18343,6 +18812,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "bdba9710-5f2f-4010-beaa-4605d38ed201")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLC Part" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "c5729eb7-59a7-4302-92c8-e6787bb5b3d4")
 			(effects
 				(font
 					(size 1 1)
@@ -18743,6 +19225,19 @@
 				)
 			)
 		)
+		(property "JLC Part" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f9d27f2f-cc3c-4832-be55-c39bd7d9d710")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/1a20bc19-766e-4a02-986c-7763d848b210/1fd43ccc-b648-47ef-bac9-679876f4fc77")
 		(sheetname "/CAN bus/")
@@ -18890,6 +19385,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLC Part" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3accd2f3-e4d0-4d0b-9b0e-253ef20c303e")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -19077,6 +19585,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "3b891daf-d3bb-4446-8778-380290f223a8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLC Part" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8df1315d-f7e9-4f45-a406-20fbe402b654")
 			(effects
 				(font
 					(size 1 1)
@@ -19374,6 +19895,19 @@
 				)
 			)
 		)
+		(property "JLC Part" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "57f2b510-ed28-48cd-a2ee-30f606ad0c41")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "LED* LED_SMD:* LED_THT:*")
 		(path "/0c25d7e3-b744-4412-990f-345f3981c38f/66ab70df-2b4d-4472-98f0-cdeb9bf77b8a")
 		(sheetname "/MCU/")
@@ -19608,6 +20142,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "c8581b59-d27b-4622-b898-0b3eb033606f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLC Part" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "39930403-e781-4a82-a7de-be5ca9bd2dd4")
 			(effects
 				(font
 					(size 1 1)
@@ -19894,6 +20441,19 @@
 				)
 			)
 		)
+		(property "JLC Part" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b5ca52d0-a934-49ad-a1ab-7f3ef0fd9a80")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/1a20bc19-766e-4a02-986c-7763d848b210/6edd9ccf-cd7f-40ed-bdcb-75e403fd4e15")
 		(sheetname "/CAN bus/")
@@ -20041,6 +20601,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLC Part" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4d1f09c7-e21b-4bb8-9785-b3ced4e156c0")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -20228,6 +20801,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "46236795-bb71-4397-9a89-2ddf60bfb9a7")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLC Part" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3cfa1ebe-8476-455b-9986-8a5ed3666e0b")
 			(effects
 				(font
 					(size 1 1)
@@ -20553,6 +21139,19 @@
 				)
 			)
 		)
+		(property "JLC Part" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a0592fc9-97a5-453b-b693-3231c7c02d57")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/0c25d7e3-b744-4412-990f-345f3981c38f/430041cd-3b4a-44c7-98e3-3d93d7f5c7ce")
 		(sheetname "/MCU/")
@@ -20700,6 +21299,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLC Part" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "20bef29b-7476-4e67-97d5-2256599c2fb5")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -20853,6 +21465,19 @@
 				)
 			)
 		)
+		(property "JLC Part" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1d04ca0f-f7ee-4877-b190-d87b238a5fa4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/574d7c4e-987b-417c-b54c-1d29058c11e6/a4c97ab5-a51d-4e20-b445-b3e9cef9cbb1")
 		(sheetname "/RTC/")
@@ -20998,6 +21623,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLC Part" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d7271bdd-1940-4989-b881-3c51e0635896")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -21149,6 +21787,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLC Part" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "638bdee4-580d-4323-aa22-afacbceffa38")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -21330,6 +21981,19 @@
 				)
 			)
 		)
+		(property "JLC Part" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "002fb728-6f04-45d9-968e-d0a575e7b854")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "Conn_4mm_FCR7350")
 		(path "/a098c346-412f-476b-bc17-1c4c6beb6056/c1df83e1-e793-4bb1-bc95-b8c7283aa1f1")
 		(sheetname "/Power/")
@@ -21340,6 +22004,7 @@
 				(pins)
 			)
 		)
+		(attr dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
 			(start -2 2.36)
@@ -21481,6 +22146,32 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLCPCB Part" "C132158"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f94fbca2-4e1b-45c5-b5e7-4c6f72ef38a2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLC Part" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0a975713-7b12-49ea-81c4-d191db8a0fd6")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -21939,6 +22630,19 @@
 				)
 			)
 		)
+		(property "JLC Part" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ebbbda93-9ef2-4d66-b28e-43533740098f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/a098c346-412f-476b-bc17-1c4c6beb6056/5be2d4c1-1e41-402d-b01f-3783ae8720ac")
 		(sheetname "/Power/")
@@ -22086,6 +22790,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLC Part" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1a536a50-0274-45bf-9423-32a68fbf2943")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -22241,6 +22958,19 @@
 				)
 			)
 		)
+		(property "JLC Part" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "edf353c4-283d-47fd-9343-f30d0df4fd70")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/0c25d7e3-b744-4412-990f-345f3981c38f/deb1d8fd-d28a-4ee5-94ba-2c2a639d973b")
 		(sheetname "/MCU/")
@@ -22388,6 +23118,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLC Part" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ca4453a3-fa16-4b4e-ab11-cd8a28a6d0a8")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -22637,6 +23380,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "7456bc6c-78d9-4a4e-8dc7-35dacc048298")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLC Part" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "43ba8d33-d734-4834-a7ae-9c58bcc67a2b")
 			(effects
 				(font
 					(size 1 1)
@@ -23112,6 +23868,19 @@
 				)
 			)
 		)
+		(property "JLC Part" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "0a604aef-0b60-434d-8dc2-1287166a34f2")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/0c25d7e3-b744-4412-990f-345f3981c38f/7f8d9472-c7f8-4236-aea4-39801748d6be")
 		(sheetname "/MCU/")
@@ -23295,6 +24064,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "6f7753b8-d752-43f1-ba0b-91618b7a6494")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLC Part" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "94c0c9f2-76f0-4d3f-ac97-439f651909a8")
 			(effects
 				(font
 					(size 1 1)
@@ -23550,6 +24332,19 @@
 				)
 			)
 		)
+		(property "JLC Part" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "87af545e-c265-4083-9e43-a17925846fdf")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/0c25d7e3-b744-4412-990f-345f3981c38f/86fbdcea-cdc1-4784-abea-1a6e8bb05eac")
 		(sheetname "/MCU/")
@@ -23695,6 +24490,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLC Part" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b8eec57e-eacb-4563-b8b0-db5f84164ec4")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -23850,6 +24658,19 @@
 				)
 			)
 		)
+		(property "JLC Part" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "e90b9b57-3e2c-441e-b2ac-e87076850301")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/a098c346-412f-476b-bc17-1c4c6beb6056/591c7c62-fcaf-4daa-9afd-268fa7229344")
 		(sheetname "/Power/")
@@ -23997,6 +24818,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLC Part" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d8bc5a55-22f9-4b0c-a6aa-e5dca64a79c4")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -24182,6 +25016,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "d28bab00-e6e7-4677-bf4e-dd578670c377")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLC Part" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7beb67cd-0409-4646-a2ba-92246ebc0532")
 			(effects
 				(font
 					(size 1 1)
@@ -24685,6 +25532,19 @@
 				)
 			)
 		)
+		(property "JLC Part" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8aa36162-8bc7-42c1-a424-43e7766e110f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "D?SOD?523*")
 		(path "/1a20bc19-766e-4a02-986c-7763d848b210/1b0052f3-a47b-4ab8-87da-c67cea326579")
 		(sheetname "/CAN bus/")
@@ -24966,6 +25826,19 @@
 				)
 			)
 		)
+		(property "JLC Part" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d1148233-6721-4df5-9a46-193ff46c41e5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/0c25d7e3-b744-4412-990f-345f3981c38f/5a70971f-c5c4-4187-a32c-cf004aa6e776")
 		(sheetname "/MCU/")
@@ -25113,6 +25986,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLC Part" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "851299d2-c88d-48c6-891c-af2895071c0d")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -25268,6 +26154,19 @@
 				)
 			)
 		)
+		(property "JLC Part" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b12c4de4-2cc5-42dd-a9ae-7031f136d6b3")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/1a20bc19-766e-4a02-986c-7763d848b210/0f1a801b-af8a-41e3-a4e7-3a8bd4261ebc")
 		(sheetname "/CAN bus/")
@@ -25415,6 +26314,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLC Part" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a8906369-14b1-4800-9014-cd0ed8cb5439")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -25570,6 +26482,19 @@
 				)
 			)
 		)
+		(property "JLC Part" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "111a4a6d-1c2f-4ce0-b10f-6cf931019c9e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/0c25d7e3-b744-4412-990f-345f3981c38f/7e480956-d40c-4dae-bd14-59d6c0b3cd35")
 		(sheetname "/MCU/")
@@ -25717,6 +26642,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLC Part" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7b8d5ad0-e5ad-4945-ac57-6a9ba560d72e")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -25904,6 +26842,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "6453eb46-9a75-4e58-a1af-4c62d91f8bc1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLC Part" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6237a4fc-3084-4539-811b-39566354027c")
 			(effects
 				(font
 					(size 1 1)
@@ -26190,6 +27141,19 @@
 				)
 			)
 		)
+		(property "JLC Part" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d0934b4f-d63a-4cce-a6b5-4dfb44944128")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/a098c346-412f-476b-bc17-1c4c6beb6056/ac58362f-81f3-4a02-add9-0b5576eb0d29")
 		(sheetname "/Power/")
@@ -26373,6 +27337,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "62ceab96-27ce-43d1-8922-7e4a2c28324d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLC Part" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8c7f136a-c6cb-43c8-9470-20f2732658c8")
 			(effects
 				(font
 					(size 1 1)
@@ -26661,6 +27638,19 @@
 				)
 			)
 		)
+		(property "JLC Part" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "abc71774-3830-425f-a798-926d8a3438d0")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/0c25d7e3-b744-4412-990f-345f3981c38f/05b1de59-3a33-480c-9f3d-b06fdfe0cd3b")
 		(sheetname "/MCU/")
@@ -26843,6 +27833,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "ae846021-339d-48a0-85e5-1012cee1a9bf")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLC Part" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5219071e-2675-462a-80f4-6aec432f4c7f")
 			(effects
 				(font
 					(size 1 1)
@@ -27317,6 +28320,19 @@
 				)
 			)
 		)
+		(property "JLC Part" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "2610b7f6-4eac-4ab5-b275-c8c21e594aa5")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "Pin* Test*")
 		(path "/1a20bc19-766e-4a02-986c-7763d848b210/137cacbf-5f1c-4d99-a36c-bfe7a1c92bf9")
 		(sheetname "/CAN bus/")
@@ -27476,6 +28492,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "7ac80c2b-bac2-43b0-af1f-050b8cdc42be")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLC Part" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "68f23583-29e0-4550-bcc3-a40c2c2d25c1")
 			(effects
 				(font
 					(size 1 1)
@@ -27764,6 +28793,19 @@
 				)
 			)
 		)
+		(property "JLC Part" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "86606394-e692-41aa-bc27-d6d2949b85ef")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/1a20bc19-766e-4a02-986c-7763d848b210/5058e4c4-c6b6-4fbf-a9a6-dcd10e6531a4")
 		(sheetname "/CAN bus/")
@@ -27911,6 +28953,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLC Part" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "08204e42-e56c-412d-8999-4290d282ca4e")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -28100,6 +29155,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "26862c60-49dd-422a-995b-f48f8ae3d71d")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLC Part" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "4eab1926-18c2-4600-a3f8-6f439f06bcd6")
 			(effects
 				(font
 					(size 1 1)
@@ -28482,6 +29550,19 @@
 				)
 			)
 		)
+		(property "JLC Part" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "cbe1c2db-4f08-4131-9aee-18cc7fdfe36b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/0c25d7e3-b744-4412-990f-345f3981c38f/9025bb1e-1181-4a1d-85f8-127e45b3fcef")
 		(sheetname "/MCU/")
@@ -28633,6 +29714,19 @@
 				)
 			)
 		)
+		(property "JLC Part" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "20919230-ac2a-4491-871a-4a23798d464b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "Pin* Test*")
 		(path "/a098c346-412f-476b-bc17-1c4c6beb6056/459fcc1f-9d74-48ad-a788-df1960f6640a")
 		(sheetname "/Power/")
@@ -28745,6 +29839,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLC Part" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "31fe8dd1-d16f-4428-895c-8013c4009022")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -28932,6 +30039,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "57c59808-0093-4514-86e8-450f9e97251e")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLC Part" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "14869a13-7bce-4d96-b20a-b47d94066486")
 			(effects
 				(font
 					(size 1 1)
@@ -29259,6 +30379,19 @@
 				)
 			)
 		)
+		(property "JLC Part" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "5a8b2a7f-6077-4368-87e0-2d0e5916b891")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "D?SOD?523*")
 		(path "/a098c346-412f-476b-bc17-1c4c6beb6056/221a9434-5e86-436e-a0e9-79684f898201")
 		(sheetname "/Power/")
@@ -29538,6 +30671,19 @@
 				)
 			)
 		)
+		(property "JLC Part" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "74310b5a-fc09-4343-be51-7075763f9949")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/197300d9-f789-41fe-8a7f-2e45720eea71/81bdfc50-4c36-404d-83e6-5ec29695343e")
 		(sheetname "/SD memory/")
@@ -29689,6 +30835,19 @@
 				)
 			)
 		)
+		(property "JLC Part" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "59f1865e-727d-4b54-9175-a4f7e3c64b28")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/1a20bc19-766e-4a02-986c-7763d848b210/7614130a-580e-42b7-8988-7f5a85bce289")
 		(sheetname "/CAN bus/")
@@ -29836,6 +30995,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLC Part" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "1ec093b0-fe95-4e10-bf09-66506a13aa81")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -30023,6 +31195,19 @@
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "2a00673b-dd29-4bbc-a183-4d2bcb9fae37")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLC Part" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b7668ea5-bc44-4ac3-af12-dd51d6f286ec")
 			(effects
 				(font
 					(size 1 1)
@@ -30403,6 +31588,19 @@
 				)
 			)
 		)
+		(property "JLC Part" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b2f88649-f1eb-47ba-82f6-a9b29302e1a9")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/197300d9-f789-41fe-8a7f-2e45720eea71/d2aa80d5-9f9b-4d0e-bacd-179f67933e92")
 		(sheetname "/SD memory/")
@@ -30554,6 +31752,19 @@
 				)
 			)
 		)
+		(property "JLC Part" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "afd31f82-2759-44f3-8740-6bb2557f60db")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "Pin* Test*")
 		(path "/a098c346-412f-476b-bc17-1c4c6beb6056/c94fff2c-e0b2-4a10-bc00-38b986128fe8")
 		(sheetname "/Power/")
@@ -30666,6 +31877,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLC Part" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "3263e784-84ff-4a8c-a049-1160e50d37d5")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -30789,6 +32013,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLC Part" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "49226d9d-e853-4a2b-b6e1-1c632fde5a2f")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -30942,6 +32179,19 @@
 				)
 			)
 		)
+		(property "JLC Part" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a26f1b84-2666-4317-ab09-253267d1e561")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "R_*")
 		(path "/a098c346-412f-476b-bc17-1c4c6beb6056/179c8bc4-f20b-4fca-846c-50abfa3df62a")
 		(sheetname "/Power/")
@@ -31087,6 +32337,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLC Part" ""
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "a5f84b3f-59fb-4924-8789-e1e53cb83477")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -31242,6 +32505,19 @@
 				)
 			)
 		)
+		(property "JLC Part" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8a16b24c-3a1b-4a5b-afb8-30c781e2c72f")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/a098c346-412f-476b-bc17-1c4c6beb6056/06bb9493-07bd-472a-bac3-942e49e2a60e")
 		(sheetname "/Power/")
@@ -31392,6 +32668,19 @@
 				)
 			)
 		)
+		(property "JLC Part" ""
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "7f99e7f6-b3d8-449f-b502-9841209600a8")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "Pin* Test*")
 		(path "/1a20bc19-766e-4a02-986c-7763d848b210/9284cc58-343f-45fc-a3dd-e7242c773eb1")
 		(sheetname "/CAN bus/")
@@ -31513,6 +32802,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLC Part" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "f1e120ed-8150-4fcb-8a1a-cd0de86fcb6e")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -31668,6 +32970,19 @@
 				)
 			)
 		)
+		(property "JLC Part" ""
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "75e4a0f9-ffae-4c95-b6df-d459f26d7212")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "C_*")
 		(path "/1a20bc19-766e-4a02-986c-7763d848b210/c39035d2-42f2-4866-9c24-1040baaf3afc")
 		(sheetname "/CAN bus/")
@@ -31815,6 +33130,19 @@
 			(effects
 				(font
 					(size 1.27 1.27)
+					(thickness 0.15)
+				)
+			)
+		)
+		(property "JLC Part" ""
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "37a91a99-92d1-423f-8fba-c68bbadd5e90")
+			(effects
+				(font
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -44210,6 +45538,114 @@
 		(uuid "f743660b-31ae-40f5-9b9e-d1238b344571")
 	)
 	(segment
+		(start -1.208996 19.892794)
+		(end -0.483996 20.617794)
+		(width 0.15)
+		(layer "F.Cu")
+		(net "Net-(U203-GPIO9)")
+		(uuid "0541b58e-4a67-462c-9bff-d4d035112f25")
+	)
+	(segment
+		(start -7.18475 17.243548)
+		(end -7.18475 18.03775)
+		(width 0.15)
+		(layer "F.Cu")
+		(net "Net-(U203-GPIO9)")
+		(uuid "1e5fa168-491c-43ba-8de1-57d069fa2b44")
+	)
+	(segment
+		(start -1.958996 20.542794)
+		(end -1.208996 19.792794)
+		(width 0.15)
+		(layer "F.Cu")
+		(net "Net-(U203-GPIO9)")
+		(uuid "7a9ac67e-5782-43dc-a6e4-b08ba68701e1")
+	)
+	(segment
+		(start -1.208996 19.792794)
+		(end -1.208996 19.892794)
+		(width 0.15)
+		(layer "F.Cu")
+		(net "Net-(U203-GPIO9)")
+		(uuid "7eca7411-a6e9-4c18-bf46-5c8b3b049c1c")
+	)
+	(segment
+		(start -2.033996 20.542794)
+		(end -1.958996 20.542794)
+		(width 0.15)
+		(layer "F.Cu")
+		(net "Net-(U203-GPIO9)")
+		(uuid "c78e2c71-475e-4bc5-8cfa-ed3220fdc23d")
+	)
+	(segment
+		(start -7.133996 17.192794)
+		(end -7.18475 17.243548)
+		(width 0.15)
+		(layer "F.Cu")
+		(net "Net-(U203-GPIO9)")
+		(uuid "f911d95e-eb11-4440-ba50-c252db087e3f")
+	)
+	(via
+		(at -1.208996 19.792794)
+		(size 0.5)
+		(drill 0.3)
+		(layers "F.Cu" "B.Cu")
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "Net-(U203-GPIO9)")
+		(uuid "5678d31b-f867-474a-aa21-71ca8eedb78c")
+	)
+	(via
+		(at -7.133996 17.192794)
+		(size 0.5)
+		(drill 0.3)
+		(layers "F.Cu" "B.Cu")
+		(capping no)
+		(covering
+			(front no)
+			(back no)
+		)
+		(plugging
+			(front no)
+			(back no)
+		)
+		(filling no)
+		(net "Net-(U203-GPIO9)")
+		(uuid "f80a7d27-936a-4465-8dd9-6fdad6fc4cc7")
+	)
+	(segment
+		(start -7.133996 17.192794)
+		(end -7.033996 17.092794)
+		(width 0.15)
+		(layer "B.Cu")
+		(net "Net-(U203-GPIO9)")
+		(uuid "32883ac6-b143-48a3-894f-38d80dfe793d")
+	)
+	(segment
+		(start -3.908996 17.092794)
+		(end -1.208996 19.792794)
+		(width 0.15)
+		(layer "B.Cu")
+		(net "Net-(U203-GPIO9)")
+		(uuid "77d3cb3b-e362-4779-bf64-e1739ee92620")
+	)
+	(segment
+		(start -7.033996 17.092794)
+		(end -3.908996 17.092794)
+		(width 0.15)
+		(layer "B.Cu")
+		(net "Net-(U203-GPIO9)")
+		(uuid "f6a51187-8e50-446e-8ce2-39579b253a9f")
+	)
+	(segment
 		(start 4.866004 33.117794)
 		(end 6.416004 33.117794)
 		(width 0.15)
@@ -44724,114 +46160,6 @@
 		(net "Net-(BT601-+)")
 		(uuid "c0cdf087-5764-47c5-9f67-cdf21e349046")
 	)
-	(segment
-		(start -1.208996 19.892794)
-		(end -0.483996 20.617794)
-		(width 0.15)
-		(layer "F.Cu")
-		(net "Net-(U203-GPIO9)")
-		(uuid "0541b58e-4a67-462c-9bff-d4d035112f25")
-	)
-	(segment
-		(start -7.18475 17.243548)
-		(end -7.18475 18.03775)
-		(width 0.15)
-		(layer "F.Cu")
-		(net "Net-(U203-GPIO9)")
-		(uuid "1e5fa168-491c-43ba-8de1-57d069fa2b44")
-	)
-	(segment
-		(start -1.958996 20.542794)
-		(end -1.208996 19.792794)
-		(width 0.15)
-		(layer "F.Cu")
-		(net "Net-(U203-GPIO9)")
-		(uuid "7a9ac67e-5782-43dc-a6e4-b08ba68701e1")
-	)
-	(segment
-		(start -1.208996 19.792794)
-		(end -1.208996 19.892794)
-		(width 0.15)
-		(layer "F.Cu")
-		(net "Net-(U203-GPIO9)")
-		(uuid "7eca7411-a6e9-4c18-bf46-5c8b3b049c1c")
-	)
-	(segment
-		(start -2.033996 20.542794)
-		(end -1.958996 20.542794)
-		(width 0.15)
-		(layer "F.Cu")
-		(net "Net-(U203-GPIO9)")
-		(uuid "c78e2c71-475e-4bc5-8cfa-ed3220fdc23d")
-	)
-	(segment
-		(start -7.133996 17.192794)
-		(end -7.18475 17.243548)
-		(width 0.15)
-		(layer "F.Cu")
-		(net "Net-(U203-GPIO9)")
-		(uuid "f911d95e-eb11-4440-ba50-c252db087e3f")
-	)
-	(via
-		(at -1.208996 19.792794)
-		(size 0.5)
-		(drill 0.3)
-		(layers "F.Cu" "B.Cu")
-		(capping no)
-		(covering
-			(front no)
-			(back no)
-		)
-		(plugging
-			(front no)
-			(back no)
-		)
-		(filling no)
-		(net "Net-(U203-GPIO9)")
-		(uuid "5678d31b-f867-474a-aa21-71ca8eedb78c")
-	)
-	(via
-		(at -7.133996 17.192794)
-		(size 0.5)
-		(drill 0.3)
-		(layers "F.Cu" "B.Cu")
-		(capping no)
-		(covering
-			(front no)
-			(back no)
-		)
-		(plugging
-			(front no)
-			(back no)
-		)
-		(filling no)
-		(net "Net-(U203-GPIO9)")
-		(uuid "f80a7d27-936a-4465-8dd9-6fdad6fc4cc7")
-	)
-	(segment
-		(start -7.133996 17.192794)
-		(end -7.033996 17.092794)
-		(width 0.15)
-		(layer "B.Cu")
-		(net "Net-(U203-GPIO9)")
-		(uuid "32883ac6-b143-48a3-894f-38d80dfe793d")
-	)
-	(segment
-		(start -3.908996 17.092794)
-		(end -1.208996 19.792794)
-		(width 0.15)
-		(layer "B.Cu")
-		(net "Net-(U203-GPIO9)")
-		(uuid "77d3cb3b-e362-4779-bf64-e1739ee92620")
-	)
-	(segment
-		(start -7.033996 17.092794)
-		(end -3.908996 17.092794)
-		(width 0.15)
-		(layer "B.Cu")
-		(net "Net-(U203-GPIO9)")
-		(uuid "f6a51187-8e50-446e-8ce2-39579b253a9f")
-	)
 	(zone
 		(net "+5V")
 		(layer "F.Cu")
@@ -44911,7 +46239,7 @@
 		(net "/MCU/I2C_SDA")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30017)
+		(priority 30019)
 		(attr
 			(teardrop
 				(type padvia)
@@ -45090,7 +46418,7 @@
 		(net "+3.3V")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30006)
+		(priority 30002)
 		(attr
 			(teardrop
 				(type padvia)
@@ -45523,7 +46851,7 @@
 		(net "+3.3V")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30002)
+		(priority 30006)
 		(attr
 			(teardrop
 				(type padvia)
@@ -46058,7 +47386,7 @@
 		(net "/CAN bus/CAN.CS")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30016)
+		(priority 30017)
 		(attr
 			(teardrop
 				(type padvia)
@@ -46082,21 +47410,14 @@
 		(filled_polygon
 			(layer "F.Cu")
 			(pts
-				(xy 20.673791 19.49504) (xy 20.900304 19.545458) (xy 20.904474 19.547297) (xy 20.905937 19.548323)
-				(xy 20.910741 19.555878) (xy 20.910741 19.55588) (xy 20.910964 19.557152) (xy 20.91055 19.56284)
-				(xy 20.874288 19.672676) (xy 20.873766 19.673985) (xy 20.873169 19.675255) (xy 20.872494 19.676492)
-				(xy 20.82254 19.756186) (xy 20.822386 19.756425) (xy 20.822224 19.75667) (xy 20.822047 19.756931)
-				(xy 20.806191 19.779559) (xy 20.762491 19.86513) (xy 20.762489 19.865134) (xy 20.762483 19.86515)
-				(xy 20.749685 19.921891) (xy 20.749668 19.922045) (xy 20.749661 19.922275) (xy 20.745848 19.981919)
-				(xy 20.744674 19.98633) (xy 20.743793 19.988124) (xy 20.737424 19.993913) (xy 20.736023 19.994442)
-				(xy 20.73189 19.995196) (xy 20.608177 19.995196) (xy 20.603697 19.994304) (xy 20.601815 19.993524)
-				(xy 20.595663 19.987599) (xy 20.595059 19.986284) (xy 20.594025 19.982287) (xy 20.588661 19.911228)
-				(xy 20.571653 19.84875) (xy 20.517704 19.756578) (xy 20.467428 19.676481) (xy 20.46695 19.675644)
-				(xy 20.466508 19.674791) (xy 20.466097 19.673911) (xy 20.465582 19.672676) (xy 20.444051 19.621037)
-				(xy 20.443772 19.620294) (xy 20.443514 19.61953) (xy 20.443287 19.618774) (xy 20.428504 19.562786)
-				(xy 20.428222 19.558229) (xy 20.428461 19.556464) (xy 20.428802 19.555878) (xy 20.432964 19.548728)
-				(xy 20.434213 19.547777) (xy 20.438753 19.545667) (xy 20.666209 19.49504) (xy 20.668751 19.494761)
-				(xy 20.671249 19.494761)
+				(xy 20.902573 19.545963) (xy 20.909904 19.551106) (xy 20.911452 19.559926) (xy 20.911141 19.561052)
+				(xy 20.874067 19.673347) (xy 20.87287 19.675893) (xy 20.82246 19.756315) (xy 20.822129 19.756815)
+				(xy 20.806194 19.779556) (xy 20.762487 19.86514) (xy 20.762485 19.865144) (xy 20.749685 19.921895)
+				(xy 20.749685 19.9219) (xy 20.7457 19.984242) (xy 20.741753 19.99228) (xy 20.734024 19.995196) (xy 20.60585 19.995196)
+				(xy 20.597577 19.991769) (xy 20.594183 19.984377) (xy 20.594173 19.984242) (xy 20.588661 19.911228)
+				(xy 20.571653 19.84875) (xy 20.517704 19.756578) (xy 20.467171 19.676072) (xy 20.466284 19.674359)
+				(xy 20.443904 19.620683) (xy 20.443391 19.619167) (xy 20.42791 19.560537) (xy 20.429111 19.551663)
+				(xy 20.436235 19.546238) (xy 20.436654 19.546135) (xy 20.667462 19.494761) (xy 20.672538 19.494761)
 			)
 		)
 	)
@@ -46145,42 +47466,6 @@
 		(net "+3.3V")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30010)
-		(attr
-			(teardrop
-				(type padvia)
-			)
-		)
-		(connect_pads yes
-			(clearance 0)
-		)
-		(min_thickness 0.0254)
-		(fill yes
-			(island_removal_mode 1)
-		)
-		(polygon
-			(pts
-				(xy -11.43475 18.292203) (xy -11.73475 18.292203) (xy -11.73475 18.35371) (xy -11.690816 18.247644)
-				(xy -12.030308 18.452508) (xy -11.895519 18.664479) (xy -11.683548 18.799268) (xy -11.478684 18.459776)
-				(xy -11.43475 18.35371)
-			)
-		)
-		(filled_polygon
-			(layer "F.Cu")
-			(pts
-				(xy -11.705229 18.270006) (xy -11.703888 18.27886) (xy -11.704435 18.280523) (xy -11.709273 18.292203)
-				(xy -11.44695 18.292203) (xy -11.438677 18.29563) (xy -11.43525 18.303903) (xy -11.43525 18.352591)
-				(xy -11.436141 18.357068) (xy -11.473169 18.446463) (xy -11.478346 18.458961) (xy -11.479135 18.460525)
-				(xy -11.67736 18.789013) (xy -11.684567 18.794326) (xy -11.693421 18.792985) (xy -11.693654 18.792841)
-				(xy -11.893321 18.665876) (xy -11.896916 18.662281) (xy -12.023881 18.462614) (xy -12.025429 18.453794)
-				(xy -12.020286 18.446463) (xy -12.0201 18.446348) (xy -11.721291 18.266034) (xy -11.712437 18.264693)
-			)
-		)
-	)
-	(zone
-		(net "+3.3V")
-		(layer "F.Cu")
-		(hatch none 0.1)
 		(priority 30007)
 		(attr
 			(teardrop
@@ -46214,7 +47499,7 @@
 		(net "/CAN bus/CAN.RESET")
 		(layer "F.Cu")
 		(hatch none 0.1)
-		(priority 30019)
+		(priority 30016)
 		(attr
 			(teardrop
 				(type padvia)
@@ -46238,15 +47523,21 @@
 		(filled_polygon
 			(layer "F.Cu")
 			(pts
-				(xy 21.556485 19.175963) (xy 21.563816 19.181106) (xy 21.565364 19.189926) (xy 21.565053 19.191052)
-				(xy 21.527979 19.303347) (xy 21.526782 19.305893) (xy 21.476372 19.386315) (xy 21.476041 19.386815)
-				(xy 21.460106 19.409556) (xy 21.416399 19.49514) (xy 21.416397 19.495144) (xy 21.403597 19.551895)
-				(xy 21.403597 19.5519) (xy 21.399612 19.614242) (xy 21.395665 19.62228) (xy 21.387936 19.625196)
-				(xy 21.259762 19.625196) (xy 21.251489 19.621769) (xy 21.248095 19.614377) (xy 21.248085 19.614242)
-				(xy 21.242573 19.541228) (xy 21.225565 19.47875) (xy 21.171616 19.386578) (xy 21.121083 19.306072)
-				(xy 21.120196 19.304359) (xy 21.097816 19.250683) (xy 21.097303 19.249167) (xy 21.081822 19.190537)
-				(xy 21.083023 19.181663) (xy 21.090147 19.176238) (xy 21.090566 19.176135) (xy 21.321374 19.124761)
-				(xy 21.32645 19.124761)
+				(xy 21.327703 19.12504) (xy 21.554216 19.175458) (xy 21.558386 19.177297) (xy 21.559849 19.178323)
+				(xy 21.564653 19.185878) (xy 21.564653 19.18588) (xy 21.564876 19.187152) (xy 21.564462 19.19284)
+				(xy 21.5282 19.302676) (xy 21.527678 19.303985) (xy 21.527081 19.305255) (xy 21.526406 19.306492)
+				(xy 21.476452 19.386186) (xy 21.476298 19.386425) (xy 21.476136 19.38667) (xy 21.475959 19.386931)
+				(xy 21.460103 19.409559) (xy 21.416403 19.49513) (xy 21.416401 19.495134) (xy 21.416395 19.49515)
+				(xy 21.403597 19.551891) (xy 21.40358 19.552045) (xy 21.403573 19.552275) (xy 21.39976 19.611919)
+				(xy 21.398586 19.61633) (xy 21.397705 19.618124) (xy 21.391336 19.623913) (xy 21.389935 19.624442)
+				(xy 21.385802 19.625196) (xy 21.262089 19.625196) (xy 21.257609 19.624304) (xy 21.255727 19.623524)
+				(xy 21.249575 19.617599) (xy 21.248971 19.616284) (xy 21.247937 19.612287) (xy 21.242573 19.541228)
+				(xy 21.225565 19.47875) (xy 21.171616 19.386578) (xy 21.12134 19.306481) (xy 21.120862 19.305644)
+				(xy 21.12042 19.304791) (xy 21.120009 19.303911) (xy 21.119494 19.302676) (xy 21.097963 19.251037)
+				(xy 21.097684 19.250294) (xy 21.097426 19.24953) (xy 21.097199 19.248774) (xy 21.082416 19.192786)
+				(xy 21.082134 19.188229) (xy 21.082373 19.186464) (xy 21.082714 19.185878) (xy 21.086876 19.178728)
+				(xy 21.088125 19.177777) (xy 21.092665 19.175667) (xy 21.320121 19.12504) (xy 21.322663 19.124761)
+				(xy 21.325161 19.124761)
 			)
 		)
 	)
@@ -46778,7 +48069,7 @@
 				(xy -27.55849 18.32) (xy -27.16 18.32) (xy -27.16 17.694) (xy -27.138326 17.641674) (xy -27.086 17.62)
 				(xy -26.734 17.62) (xy -26.681674 17.641674) (xy -26.66 17.694) (xy -26.66 18.32) (xy -26.261511 18.32)
 				(xy -26.26151 18.32) (xy -26.068317 18.281572) (xy -26.068306 18.281569) (xy -26.068305 18.281568)
-				(xy -26.068302 18.281568) (xy -25.901657 18.212541) (xy -25.886324 18.20619) (xy -25.72254 18.096753)
+				(xy -26.068302 18.281568) (xy -25.901027 18.21228) (xy -25.886324 18.20619) (xy -25.72254 18.096753)
 				(xy -25.583246 17.957459) (xy -25.580169 17.952855) (xy -25.538826 17.89098) (xy -25.473809 17.793675)
 				(xy -25.472836 17.791326) (xy -25.39843 17.611696) (xy -25.398428 17.611688) (xy -25.398426 17.611683)
 				(xy -25.390136 17.57) (xy -25.390137 17.57) (xy -26.029755 17.57) (xy -26.082081 17.548326) (xy -26.103755 17.496)
@@ -48707,7 +49998,7 @@
 				(xy -13.203618 18.32321) (xy -13.193207 18.298076) (xy -13.177168 18.274073) (xy -13.048042 18.144947)
 				(xy -13.024031 18.128905) (xy -13.019161 18.126888) (xy -12.962525 18.126894) (xy -12.92248 18.166946)
 				(xy -12.922483 18.223577) (xy -12.925164 18.23005) (xy -12.925166 18.230052) (xy -12.934918 18.253596)
-				(xy -12.935549 18.25512) (xy -12.935549 18.255121) (xy -12.959497 18.312931) (xy -12.959497 18.413283)
+				(xy -12.935549 18.25512) (xy -12.936802 18.258146) (xy -12.959497 18.312931) (xy -12.959497 18.413283)
 				(xy -12.959496 18.41332) (xy -12.959496 23.750224) (xy -12.965126 23.778536) (xy -12.969319 23.788658)
 				(xy -13.009364 23.828707) (xy -13.059171 23.831153) (xy -13.069606 23.827987) (xy -13.075242 23.825969)
 				(xy -13.081068 23.82451) (xy -13.087621 23.822522) (xy -13.090876 23.822923) (xy -13.104541 23.820205)
@@ -49326,18 +50617,18 @@
 				(xy 6.579356 20.376501) (xy 6.677677 20.376501) (xy 6.679962 20.376501) (xy 6.679994 20.3765) (xy 6.937414 20.3765)
 				(xy 6.946145 20.3765) (xy 6.946147 20.376501) (xy 7.035857 20.376501) (xy 7.036944 20.37605) (xy 7.042797 20.376024)
 				(xy 7.044595 20.375849) (xy 7.051771 20.3755) (xy 7.698188 20.3755) (xy 7.705441 20.375856) (xy 7.71198 20.3765)
-				(xy 7.714143 20.3765) (xy 7.803852 20.3765) (xy 13.854085 20.3765) (xy 13.854087 20.376501) (xy 13.943797 20.376501)
-				(xy 13.944884 20.37605) (xy 13.950737 20.376024) (xy 13.952535 20.375849) (xy 13.959711 20.3755)
-				(xy 16.595146 20.3755) (xy 16.623461 20.381131) (xy 16.641229 20.388491) (xy 16.681278 20.428536)
-				(xy 16.681279 20.428539) (xy 16.693534 20.458125) (xy 16.693538 20.458133) (xy 16.759882 20.557422)
-				(xy 16.759883 20.557425) (xy 16.764719 20.564664) (xy 16.764724 20.564669) (xy 16.855331 20.655276)
-				(xy 16.961873 20.726465) (xy 16.961878 20.726467) (xy 16.961877 20.726467) (xy 16.987135 20.736929)
-				(xy 17.080256 20.775501) (xy 17.080258 20.775501) (xy 17.08026 20.775502) (xy 17.122903 20.783984)
-				(xy 17.205931 20.8005) (xy 17.205933 20.8005) (xy 17.334067 20.8005) (xy 17.334069 20.8005) (xy 17.459744 20.775501)
-				(xy 17.489214 20.763294) (xy 17.511375 20.754115) (xy 17.539693 20.748482) (xy 17.558925 20.748482)
-				(xy 17.611251 20.770156) (xy 18.822748 21.981653) (xy 18.822755 21.981661) (xy 18.824612 21.983518)
-				(xy 18.892263 22.051169) (xy 18.892266 22.051171) (xy 18.931191 22.067294) (xy 18.975145 22.0855)
-				(xy 19.064854 22.0855) (xy 19.284246 22.0855) (xy 19.31256 22.091131) (xy 19.319923 22.094181) (xy 19.359971 22.134228)
+				(xy 7.714143 20.3765) (xy 13.854085 20.3765) (xy 13.854087 20.376501) (xy 13.943797 20.376501) (xy 13.944884 20.37605)
+				(xy 13.950737 20.376024) (xy 13.952535 20.375849) (xy 13.959711 20.3755) (xy 16.595146 20.3755)
+				(xy 16.623461 20.381131) (xy 16.641229 20.388491) (xy 16.681278 20.428536) (xy 16.681279 20.428539)
+				(xy 16.693534 20.458125) (xy 16.693538 20.458133) (xy 16.759882 20.557422) (xy 16.759883 20.557425)
+				(xy 16.764719 20.564664) (xy 16.764724 20.564669) (xy 16.855331 20.655276) (xy 16.961873 20.726465)
+				(xy 16.961878 20.726467) (xy 16.961877 20.726467) (xy 16.987135 20.736929) (xy 17.080256 20.775501)
+				(xy 17.080258 20.775501) (xy 17.08026 20.775502) (xy 17.122903 20.783984) (xy 17.205931 20.8005)
+				(xy 17.205933 20.8005) (xy 17.334067 20.8005) (xy 17.334069 20.8005) (xy 17.459744 20.775501) (xy 17.489214 20.763294)
+				(xy 17.511375 20.754115) (xy 17.539693 20.748482) (xy 17.558925 20.748482) (xy 17.611251 20.770156)
+				(xy 18.822748 21.981653) (xy 18.822755 21.981661) (xy 18.824612 21.983518) (xy 18.892263 22.051169)
+				(xy 18.892266 22.051171) (xy 18.931191 22.067294) (xy 18.975145 22.0855) (xy 19.064854 22.0855)
+				(xy 19.284246 22.0855) (xy 19.31256 22.091131) (xy 19.319923 22.094181) (xy 19.359971 22.134228)
 				(xy 19.359973 22.190865) (xy 19.356925 22.198224) (xy 19.340883 22.222233) (xy 19.276805 22.28631)
 				(xy 19.22543 22.3914) (xy 19.224865 22.393842) (xy 19.224658 22.396705) (xy 19.215504 22.459525)
 				(xy 19.215504 22.905217) (xy 19.209871 22.933535) (xy 19.199463 22.958663) (xy 19.183421 22.982672)
@@ -55980,7 +57271,7 @@
 		(net "+3.3V")
 		(layer "B.Cu")
 		(hatch none 0.1)
-		(priority 30004)
+		(priority 30005)
 		(attr
 			(teardrop
 				(type padvia)
@@ -56049,7 +57340,7 @@
 		(net "+3.3V")
 		(layer "B.Cu")
 		(hatch none 0.1)
-		(priority 30009)
+		(priority 30008)
 		(attr
 			(teardrop
 				(type padvia)
@@ -56082,7 +57373,7 @@
 		(net "+3.3V")
 		(layer "B.Cu")
 		(hatch none 0.1)
-		(priority 30011)
+		(priority 30013)
 		(attr
 			(teardrop
 				(type padvia)
@@ -56161,7 +57452,7 @@
 		(net "+3.3V")
 		(layer "B.Cu")
 		(hatch none 0.1)
-		(priority 30010)
+		(priority 30012)
 		(attr
 			(teardrop
 				(type padvia)
@@ -56193,7 +57484,7 @@
 		(net "+3.3V")
 		(layer "B.Cu")
 		(hatch none 0.1)
-		(priority 30012)
+		(priority 30015)
 		(attr
 			(teardrop
 				(type padvia)
@@ -56524,7 +57815,7 @@
 		(net "+3.3V")
 		(layer "B.Cu")
 		(hatch none 0.1)
-		(priority 30013)
+		(priority 30016)
 		(attr
 			(teardrop
 				(type padvia)
@@ -56711,7 +58002,7 @@
 		(net "+3.3V")
 		(layer "B.Cu")
 		(hatch none 0.1)
-		(priority 30017)
+		(priority 30010)
 		(attr
 			(teardrop
 				(type padvia)
@@ -56744,7 +58035,7 @@
 		(net "+3.3V")
 		(layer "B.Cu")
 		(hatch none 0.1)
-		(priority 30006)
+		(priority 30009)
 		(attr
 			(teardrop
 				(type padvia)
@@ -56813,7 +58104,7 @@
 		(net "+3.3V")
 		(layer "B.Cu")
 		(hatch none 0.1)
-		(priority 30003)
+		(priority 30004)
 		(attr
 			(teardrop
 				(type padvia)
@@ -56958,7 +58249,7 @@
 		(net "+3.3V")
 		(layer "B.Cu")
 		(hatch none 0.1)
-		(priority 30014)
+		(priority 30017)
 		(attr
 			(teardrop
 				(type padvia)
@@ -56991,7 +58282,7 @@
 		(net "+3.3V")
 		(layer "B.Cu")
 		(hatch none 0.1)
-		(priority 30008)
+		(priority 30006)
 		(attr
 			(teardrop
 				(type padvia)
@@ -57024,7 +58315,7 @@
 		(net "+3.3V")
 		(layer "B.Cu")
 		(hatch none 0.1)
-		(priority 30015)
+		(priority 30014)
 		(attr
 			(teardrop
 				(type padvia)
@@ -57056,7 +58347,7 @@
 		(net "+3.3V")
 		(layer "B.Cu")
 		(hatch none 0.1)
-		(priority 30005)
+		(priority 30003)
 		(attr
 			(teardrop
 				(type padvia)
@@ -57413,7 +58704,7 @@
 		(net "+3.3V")
 		(layer "B.Cu")
 		(hatch none 0.1)
-		(priority 30016)
+		(priority 30011)
 		(attr
 			(teardrop
 				(type padvia)

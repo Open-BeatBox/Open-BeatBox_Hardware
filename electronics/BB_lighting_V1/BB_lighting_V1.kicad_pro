@@ -622,7 +622,7 @@
           "group_by": false,
           "label": "MPN",
           "name": "MPN",
-          "show": false
+          "show": true
         },
         {
           "group_by": false,
@@ -635,6 +635,12 @@
           "label": "Description",
           "name": "Description",
           "show": false
+        },
+        {
+          "group_by": false,
+          "label": "JLCPCB Part",
+          "name": "JLCPCB Part",
+          "show": true
         }
       ],
       "filter_string": "",
@@ -722,7 +728,7 @@
         "uuid": "ebdc5608-8877-4853-8afc-12eb95545037"
       }
     ],
-    "used_designators": "C201,C301-318,C401-406,C501-502,R201,R301-315,R401-405,R501-510,#PWR508",
+    "used_designators": "",
     "variants": []
   },
   "sheets": [

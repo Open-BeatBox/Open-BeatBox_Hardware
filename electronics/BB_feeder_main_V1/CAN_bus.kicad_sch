@@ -393,11 +393,10 @@
 					)
 				)
 			)
-			(property "JLC Part" "C19077344"
+			(property "JLCPCB Part" "C19077344"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
-				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -898,7 +897,7 @@
 					)
 				)
 			)
-			(property "JLC Part" "C141882"
+			(property "JLCPCB Part" "C141882"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -1398,7 +1397,7 @@
 					)
 				)
 			)
-			(property "JLC Part" "C184944"
+			(property "JLCPCB Part" "C184944"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2025,6 +2024,7 @@
 				(at 17.78 -12.192 0)
 				(show_name no)
 				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -2042,7 +2042,7 @@
 					)
 				)
 			)
-			(property "JLC Part" "C128609"
+			(property "JLCPCB Part" "C128609"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2301,6 +2301,7 @@
 				(at -0.762 16.51 0)
 				(show_name no)
 				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -2318,7 +2319,7 @@
 					)
 				)
 			)
-			(property "JLC Part" "C1870467"
+			(property "JLCPCB Part" "C1870467"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -2701,6 +2702,17 @@
 					)
 				)
 			)
+			(property "JLCPCB Part" "C233383"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
 			(property "ki_keywords" "esd tvs unidirectional diode"
 				(at 0 0 0)
 				(show_name no)
@@ -2888,7 +2900,7 @@
 					)
 				)
 			)
-			(property "JLC Part" "C343989"
+			(property "JLCPCB Part" "C343989"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3013,7 +3025,7 @@
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "TP"
-				(at 0 6.858 0)
+				(at 0 7.493 90)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -3066,6 +3078,17 @@
 					)
 				)
 			)
+			(property "Symbol Name" "TestPoint_SMD"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
 			(property "ki_keywords" "test point tp"
 				(at 0 0 0)
 				(show_name no)
@@ -3088,20 +3111,18 @@
 					)
 				)
 			)
-			(symbol "TestPoint_SMD_0_1"
+			(symbol "TestPoint_SMD_1_1"
 				(circle
 					(center 0 3.302)
 					(radius 0.762)
 					(stroke
 						(width 0)
-						(type default)
+						(type solid)
 					)
 					(fill
 						(type none)
 					)
 				)
-			)
-			(symbol "TestPoint_SMD_1_1"
 				(pin passive line
 					(at 0 0 90)
 					(length 2.54)
@@ -3137,7 +3158,7 @@
 			(in_pos_files yes)
 			(duplicate_pin_numbers_are_jumpers no)
 			(property "Reference" "TP"
-				(at 0 6.858 0)
+				(at 0 7.366 90)
 				(show_name no)
 				(do_not_autoplace no)
 				(effects
@@ -5762,6 +5783,7 @@
 		)
 		(property "MPN" "MMBZ27VCLT1G"
 			(at 192.278 116.84 90)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5781,7 +5803,7 @@
 				)
 			)
 		)
-		(property "JLC Part" "C128609"
+		(property "JLCPCB Part" "C128609"
 			(at 189.23 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -5866,6 +5888,17 @@
 			)
 		)
 		(property "Description" "test point"
+			(at 77.47 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Symbol Name" "TestPoint_SMD"
 			(at 77.47 127 0)
 			(hide yes)
 			(show_name no)
@@ -6431,6 +6464,7 @@
 		)
 		(property "MPN" "CSTNE16M0VH3L000R0"
 			(at 148.59 161.29 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6450,7 +6484,7 @@
 				)
 			)
 		)
-		(property "JLC Part" "C1870467"
+		(property "JLCPCB Part" "C1870467"
 			(at 148.59 166.37 0)
 			(hide yes)
 			(show_name no)
@@ -6592,7 +6626,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" ""
 			(at 53.848 124.46 90)
 			(hide yes)
 			(show_name no)
@@ -6706,6 +6740,17 @@
 				)
 			)
 		)
+		(property "Symbol Name" "TestPoint_SMD"
+			(at 80.01 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "3e97e336-73b3-45de-a867-24a5bcb83ee5")
 		)
@@ -6805,7 +6850,7 @@
 				)
 			)
 		)
-		(property "JLC Part" "C343989"
+		(property "JLCPCB Part" "C343989"
 			(at 222.25 26.67 0)
 			(hide yes)
 			(show_name no)
@@ -6863,7 +6908,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" ""
 			(at 166.37 122.2248 0)
 			(hide yes)
 			(show_name no)
@@ -7022,7 +7067,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" ""
 			(at 65.278 124.46 90)
 			(hide yes)
 			(show_name no)
@@ -7263,7 +7308,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" ""
 			(at 150.8252 111.76 0)
 			(hide yes)
 			(show_name no)
@@ -7534,6 +7579,17 @@
 				)
 			)
 		)
+		(property "Symbol Name" "TestPoint_SMD"
+			(at 205.74 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "fd11fb61-f40b-48db-a6d8-daa546375485")
 		)
@@ -7655,7 +7711,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" ""
 			(at 105.41 114.6048 0)
 			(hide yes)
 			(show_name no)
@@ -7869,7 +7925,7 @@
 				)
 			)
 		)
-		(property "JLC Part" "C343989"
+		(property "JLCPCB Part" "C343989"
 			(at 222.25 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -8087,7 +8143,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" ""
 			(at 105.41 108.2548 0)
 			(hide yes)
 			(show_name no)
@@ -8248,7 +8304,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" ""
 			(at 151.638 118.11 90)
 			(hide yes)
 			(show_name no)
@@ -8340,7 +8396,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 26.67 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -8383,9 +8439,8 @@
 				)
 			)
 		)
-		(property "JLC Part" "C19077344"
+		(property "JLCPCB Part" "C19077344"
 			(at 26.67 52.07 0)
-			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8565,6 +8620,17 @@
 			)
 		)
 		(property "Description" "test point"
+			(at 82.55 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Symbol Name" "TestPoint_SMD"
 			(at 82.55 127 0)
 			(hide yes)
 			(show_name no)
@@ -8892,6 +8958,7 @@
 		)
 		(property "MPN" "MMBZ27VCLT1G"
 			(at 192.786 139.7 90)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8911,7 +8978,7 @@
 				)
 			)
 		)
-		(property "JLC Part" "C128609"
+		(property "JLCPCB Part" "C128609"
 			(at 189.23 146.05 0)
 			(hide yes)
 			(show_name no)
@@ -8996,6 +9063,17 @@
 			)
 		)
 		(property "Description" "test point"
+			(at 85.09 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Symbol Name" "TestPoint_SMD"
 			(at 85.09 127 0)
 			(hide yes)
 			(show_name no)
@@ -9140,7 +9218,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "~"
+		(property "Datasheet" ""
 			(at 257.81 52.07 0)
 			(hide yes)
 			(show_name no)
@@ -9183,7 +9261,7 @@
 				)
 			)
 		)
-		(property "JLC Part" "C141882"
+		(property "JLCPCB Part" "C141882"
 			(at 257.81 52.07 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9263,7 +9341,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" ""
 			(at 151.638 128.27 90)
 			(hide yes)
 			(show_name no)
@@ -9344,7 +9422,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" ""
 			(at 69.088 124.46 90)
 			(hide yes)
 			(show_name no)
@@ -9458,6 +9536,17 @@
 				)
 			)
 		)
+		(property "Symbol Name" "TestPoint_SMD"
+			(at 203.2 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "283737e4-7ada-49af-abfe-257f454004b0")
 		)
@@ -9502,7 +9591,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" ""
 			(at 123.19 114.6048 0)
 			(hide yes)
 			(show_name no)
@@ -9662,7 +9751,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" ""
 			(at 57.912 124.46 90)
 			(hide yes)
 			(show_name no)
@@ -10034,6 +10123,17 @@
 				)
 			)
 		)
+		(property "JLCPCB Part" "C233383"
+			(at 173.99 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "0405f798-3577-4c89-ae50-3a2144a21a03")
 		)
@@ -10138,7 +10238,7 @@
 				)
 			)
 		)
-		(property "JLC Part" "C184944"
+		(property "JLCPCB Part" "C184944"
 			(at 110.49 153.67 0)
 			(hide yes)
 			(show_name no)
@@ -10276,7 +10376,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" ""
 			(at 150.8252 142.24 0)
 			(hide yes)
 			(show_name no)

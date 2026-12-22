@@ -5,6 +5,144 @@
 	(uuid "1639fa12-1e2b-4986-980d-8dbfa58d593e")
 	(paper "A4")
 	(lib_symbols
+		(symbol "BOM_ASS_1"
+			(pin_names
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "BOM"
+				(at 0 4.064 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" ""
+				(at -19.05 14.224 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" "Pierrelib:Placeholder"
+				(at -11.176 24.638 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 10.16 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Included into PCBA assembly"
+				(at -12.446 25.654 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "MPN" ""
+				(at -20.066 23.114 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Manufacturer" ""
+				(at -20.066 25.654 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "Conn_4mm_FCR7350"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "BOM_ASS_1_1_1"
+				(rectangle
+					(start -2.286 2.286)
+					(end 2.286 -2.286)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(text "BOM\nASS"
+					(at 0 0 0)
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(pin no_connect line
+					(at -5.08 0 0)
+					(length 2.54)
+					(hide yes)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Jumper:SolderJumper_2_Open"
 			(pin_numbers
 				(hide yes)
@@ -13,7 +151,7 @@
 				(offset 0)
 				(hide yes)
 			)
-			(exclude_from_sim yes)
+			(exclude_from_sim no)
 			(in_bom no)
 			(on_board yes)
 			(in_pos_files yes)
@@ -50,7 +188,7 @@
 				)
 			)
 			(property "Datasheet" ""
-				(at 0 0 0)
+				(at 0 -7.62 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -61,7 +199,7 @@
 				)
 			)
 			(property "Description" "Solder Jumper, 2-pole, open"
-				(at 0 0 0)
+				(at 0 -5.08 0)
 				(show_name no)
 				(do_not_autoplace no)
 				(hide yes)
@@ -99,7 +237,7 @@
 						(xy -0.254 1.016) (xy -0.254 -1.016)
 					)
 					(stroke
-						(width 0)
+						(width 0.1524)
 						(type default)
 					)
 					(fill
@@ -111,19 +249,7 @@
 					(mid -1.2656 0)
 					(end -0.254 1.016)
 					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start -0.254 -1.016)
-					(mid -1.2656 0)
-					(end -0.254 1.016)
-					(stroke
-						(width 0)
+						(width 0.1524)
 						(type default)
 					)
 					(fill
@@ -135,19 +261,7 @@
 					(mid 1.2656 0)
 					(end 0.254 -1.016)
 					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(arc
-					(start 0.254 1.016)
-					(mid 1.2656 0)
-					(end 0.254 -1.016)
-					(stroke
-						(width 0)
+						(width 0.1524)
 						(type default)
 					)
 					(fill
@@ -159,7 +273,7 @@
 						(xy 0.254 1.016) (xy 0.254 -1.016)
 					)
 					(stroke
-						(width 0)
+						(width 0.1524)
 						(type default)
 					)
 					(fill
@@ -169,8 +283,8 @@
 			)
 			(symbol "SolderJumper_2_Open_1_1"
 				(pin passive line
-					(at -3.81 0 0)
-					(length 2.54)
+					(at -5.08 0 0)
+					(length 3.81)
 					(name "A"
 						(effects
 							(font
@@ -187,8 +301,8 @@
 					)
 				)
 				(pin passive line
-					(at 3.81 0 180)
-					(length 2.54)
+					(at 5.08 0 180)
+					(length 3.81)
 					(name "B"
 						(effects
 							(font
@@ -1465,22 +1579,22 @@
 		(uuid "a443f021-b425-401a-8ce1-cc5d3f625670")
 	)
 	(junction
-		(at 82.55 99.06)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "05724e50-4bf4-4000-9ab9-4a49a0dc938f")
-	)
-	(junction
 		(at 82.55 104.14)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "953470a7-13c4-4d09-a687-daa582449763")
+		(uuid "1626afa5-8377-470c-afdb-5b4b1b88cdc2")
+	)
+	(junction
+		(at 82.55 99.06)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "1d2dabf9-f895-47ab-8a9e-1a0a4aea6144")
 	)
 	(junction
 		(at 82.55 101.6)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "dbaf57fe-c8c9-4765-8c97-17b8d4754031")
+		(uuid "359b5bf1-0e55-48f1-9dba-523847559b32")
 	)
 	(no_connect
 		(at 124.46 91.44)
@@ -1728,7 +1842,7 @@
 	)
 	(wire
 		(pts
-			(xy 82.55 101.6) (xy 96.52 101.6)
+			(xy 82.55 101.6) (xy 95.25 101.6)
 		)
 		(stroke
 			(width 0)
@@ -1755,16 +1869,6 @@
 			(type default)
 		)
 		(uuid "19ac3797-0cd3-4b55-abea-e0d9603bb562")
-	)
-	(wire
-		(pts
-			(xy 104.14 101.6) (xy 124.46 101.6)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "205b3a52-8013-4510-9149-8a707c80c9f3")
 	)
 	(wire
 		(pts
@@ -1798,7 +1902,7 @@
 	)
 	(wire
 		(pts
-			(xy 99.06 73.66) (xy 113.03 73.66)
+			(xy 99.06 73.66) (xy 110.49 73.66)
 		)
 		(stroke
 			(width 0)
@@ -1886,6 +1990,16 @@
 		)
 		(uuid "5533b702-02bb-45ee-8a0d-073baa24145b")
 	)
+	(wire
+		(pts
+			(xy 105.41 101.6) (xy 124.46 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "56fed220-9059-418c-8da3-db0b929cf545")
+	)
 	(bus
 		(pts
 			(xy 173.99 106.68) (xy 173.99 104.14)
@@ -1898,7 +2012,7 @@
 	)
 	(wire
 		(pts
-			(xy 82.55 99.06) (xy 96.52 99.06)
+			(xy 82.55 99.06) (xy 95.25 99.06)
 		)
 		(stroke
 			(width 0)
@@ -1978,7 +2092,7 @@
 	)
 	(wire
 		(pts
-			(xy 104.14 106.68) (xy 124.46 106.68)
+			(xy 105.41 106.68) (xy 124.46 106.68)
 		)
 		(stroke
 			(width 0)
@@ -1988,7 +2102,7 @@
 	)
 	(wire
 		(pts
-			(xy 99.06 76.2) (xy 113.03 76.2)
+			(xy 99.06 76.2) (xy 110.49 76.2)
 		)
 		(stroke
 			(width 0)
@@ -2036,16 +2150,6 @@
 		)
 		(uuid "b020b436-3ad3-4dc0-8fb5-214cb3733336")
 	)
-	(wire
-		(pts
-			(xy 104.14 99.06) (xy 124.46 99.06)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "b05c673b-572b-4703-b546-0b7c1cd38855")
-	)
 	(bus
 		(pts
 			(xy 173.99 66.04) (xy 173.99 63.5)
@@ -2068,7 +2172,7 @@
 	)
 	(wire
 		(pts
-			(xy 82.55 104.14) (xy 96.52 104.14)
+			(xy 82.55 104.14) (xy 95.25 104.14)
 		)
 		(stroke
 			(width 0)
@@ -2095,6 +2199,16 @@
 			(type default)
 		)
 		(uuid "bfff5f08-195f-4eb7-9d41-97e26350f10a")
+	)
+	(wire
+		(pts
+			(xy 105.41 99.06) (xy 124.46 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c3f3b1ab-4dfe-4c10-88f2-0e331f9105c1")
 	)
 	(wire
 		(pts
@@ -2138,7 +2252,7 @@
 	)
 	(wire
 		(pts
-			(xy 99.06 71.12) (xy 113.03 71.12)
+			(xy 99.06 71.12) (xy 110.49 71.12)
 		)
 		(stroke
 			(width 0)
@@ -2178,7 +2292,7 @@
 	)
 	(wire
 		(pts
-			(xy 82.55 106.68) (xy 96.52 106.68)
+			(xy 82.55 106.68) (xy 95.25 106.68)
 		)
 		(stroke
 			(width 0)
@@ -2218,7 +2332,7 @@
 	)
 	(wire
 		(pts
-			(xy 104.14 104.14) (xy 124.46 104.14)
+			(xy 105.41 104.14) (xy 124.46 104.14)
 		)
 		(stroke
 			(width 0)
@@ -2443,17 +2557,17 @@
 	)
 	(symbol
 		(lib_id "Jumper:SolderJumper_2_Open")
-		(at 116.84 76.2 0)
+		(at 115.57 76.2 0)
 		(unit 1)
 		(body_style 1)
-		(exclude_from_sim yes)
+		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "0084b13b-1cd1-41a4-899c-0749a61ae5a4")
 		(property "Reference" "JP408"
-			(at 112.776 74.93 0)
+			(at 111.506 74.93 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2463,7 +2577,7 @@
 			)
 		)
 		(property "Value" "SolderJumper_2_Open"
-			(at 116.84 72.39 0)
+			(at 115.57 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2474,7 +2588,7 @@
 			)
 		)
 		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
-			(at 116.84 76.2 0)
+			(at 115.57 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2485,7 +2599,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 116.84 76.2 0)
+			(at 115.57 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2496,7 +2610,18 @@
 			)
 		)
 		(property "Description" "Solder Jumper, 2-pole, open"
-			(at 116.84 76.2 0)
+			(at 115.57 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC Part" ""
+			(at 115.57 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2600,6 +2725,17 @@
 		)
 		(property "Manufacturer" "Adafruit"
 			(at 130.81 115.316 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC Part" ""
+			(at 138.43 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2822,7 +2958,7 @@
 		(at 100.33 101.6 0)
 		(unit 1)
 		(body_style 1)
-		(exclude_from_sim yes)
+		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
@@ -2882,6 +3018,17 @@
 				)
 			)
 		)
+		(property "JLC Part" ""
+			(at 100.33 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "ddfd34a4-b1a8-4f9d-a075-aa2acbee531b")
 		)
@@ -2898,6 +3045,7 @@
 		)
 	)
 	(symbol
+		(lib_name "BOM_ASS_1")
 		(lib_id "Pierrelib:BOM_ASS")
 		(at 125.73 127 0)
 		(unit 1)
@@ -2997,6 +3145,17 @@
 				)
 			)
 		)
+		(property "JLCPCB Part" "C7499336"
+			(at 125.73 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "NC"
 			(uuid "d1a0bd89-2e9d-47fa-aec5-03cea69b677c")
 		)
@@ -3014,7 +3173,7 @@
 		(at 100.33 99.06 0)
 		(unit 1)
 		(body_style 1)
-		(exclude_from_sim yes)
+		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
@@ -3074,6 +3233,17 @@
 				)
 			)
 		)
+		(property "JLC Part" ""
+			(at 100.33 99.06 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "61b0a115-d412-4e7e-952d-ab4cf8c104d6")
 		)
@@ -3091,17 +3261,17 @@
 	)
 	(symbol
 		(lib_id "Jumper:SolderJumper_2_Open")
-		(at 116.84 73.66 0)
+		(at 115.57 73.66 0)
 		(unit 1)
 		(body_style 1)
-		(exclude_from_sim yes)
+		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "8737b74d-8e73-4673-9e93-d371ae6afe64")
 		(property "Reference" "JP407"
-			(at 112.776 72.39 0)
+			(at 111.506 72.39 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3111,7 +3281,7 @@
 			)
 		)
 		(property "Value" "SolderJumper_2_Open"
-			(at 116.84 69.85 0)
+			(at 115.57 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3122,7 +3292,7 @@
 			)
 		)
 		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
-			(at 116.84 73.66 0)
+			(at 115.57 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3133,7 +3303,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 116.84 73.66 0)
+			(at 115.57 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3144,7 +3314,18 @@
 			)
 		)
 		(property "Description" "Solder Jumper, 2-pole, open"
-			(at 116.84 73.66 0)
+			(at 115.57 73.66 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC Part" ""
+			(at 115.57 73.66 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3171,17 +3352,17 @@
 	)
 	(symbol
 		(lib_id "Jumper:SolderJumper_2_Open")
-		(at 116.84 71.12 0)
+		(at 115.57 71.12 0)
 		(unit 1)
 		(body_style 1)
-		(exclude_from_sim yes)
+		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "9f0fc393-9192-4294-8dcb-7eb479e64c8c")
 		(property "Reference" "JP406"
-			(at 112.776 69.85 0)
+			(at 111.506 69.85 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3191,7 +3372,7 @@
 			)
 		)
 		(property "Value" "SolderJumper_2_Open"
-			(at 116.84 67.31 0)
+			(at 115.57 67.31 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3202,7 +3383,7 @@
 			)
 		)
 		(property "Footprint" "Jumper:SolderJumper-2_P1.3mm_Open_RoundedPad1.0x1.5mm"
-			(at 116.84 71.12 0)
+			(at 115.57 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3213,7 +3394,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 116.84 71.12 0)
+			(at 115.57 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3224,7 +3405,18 @@
 			)
 		)
 		(property "Description" "Solder Jumper, 2-pole, open"
-			(at 116.84 71.12 0)
+			(at 115.57 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC Part" ""
+			(at 115.57 71.12 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3254,7 +3446,7 @@
 		(at 100.33 104.14 0)
 		(unit 1)
 		(body_style 1)
-		(exclude_from_sim yes)
+		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
@@ -3304,6 +3496,17 @@
 			)
 		)
 		(property "Description" "Solder Jumper, 2-pole, open"
+			(at 100.33 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC Part" ""
 			(at 100.33 104.14 0)
 			(hide yes)
 			(show_name no)
@@ -3412,7 +3615,7 @@
 		(at 100.33 106.68 0)
 		(unit 1)
 		(body_style 1)
-		(exclude_from_sim yes)
+		(exclude_from_sim no)
 		(in_bom no)
 		(on_board yes)
 		(in_pos_files yes)
@@ -3462,6 +3665,17 @@
 			)
 		)
 		(property "Description" "Solder Jumper, 2-pole, open"
+			(at 100.33 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLC Part" ""
 			(at 100.33 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -3577,6 +3791,17 @@
 			)
 		)
 		(property "JLC Part" "C7499336"
+			(at 125.73 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part" "C7499336"
 			(at 125.73 120.65 0)
 			(hide yes)
 			(show_name no)

@@ -2703,6 +2703,17 @@
 					)
 				)
 			)
+			(property "JLCPCB Part" "C233383"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
 			(property "ki_keywords" "esd tvs unidirectional diode"
 				(at 0 0 0)
 				(show_name no)
@@ -8058,7 +8069,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp yes)
+		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "9466ec11-51e3-4625-be71-64d5bc583807")
 		(property "Reference" "J401"
@@ -8589,7 +8600,7 @@
 		(in_bom yes)
 		(on_board yes)
 		(in_pos_files yes)
-		(dnp yes)
+		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "bd89a52f-9970-407c-8d4c-38aa0cab706a")
 		(property "Reference" "J402"
@@ -8951,6 +8962,17 @@
 			)
 		)
 		(property "Manufacturer" "onsemi"
+			(at 177.8 43.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part" "C233383"
 			(at 177.8 43.18 0)
 			(hide yes)
 			(show_name no)

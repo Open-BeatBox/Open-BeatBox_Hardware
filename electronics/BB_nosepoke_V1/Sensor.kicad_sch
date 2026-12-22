@@ -393,6 +393,16 @@
 					)
 				)
 			)
+			(property "JLCPCB Part" "C919627"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
 			(property "ki_keywords" "Capteurs optiques Faisceau de passage 0,394po (10mm) Montage sur CI"
 				(at 0 0 0)
 				(show_name no)
@@ -1522,6 +1532,16 @@
 		(property "Manufacturer" "SHARP"
 			(at 125.73 82.55 0)
 			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part" "C919627"
+			(at 125.73 82.55 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
